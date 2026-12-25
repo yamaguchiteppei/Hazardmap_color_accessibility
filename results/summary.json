@@ -1,0 +1,17 @@
+{
+  "gray_upper_bound_dE00": 7.739157602190971,
+  "mean_shift": {
+    "standard": 0.0,
+    "proposal_A": 3.993113711919578,
+    "proposal_B": 5.995691472402183,
+    "ylorrd": 23.834963132169843
+  },
+  "violation": {
+    "standard": 1.337937565935846,
+    "proposal_A": 0.0,
+    "proposal_B": 0.0,
+    "ylorrd": 124.63231237562796
+  },
+  "sigma_unit": "OKLab x100",
+  "mc_samples_per_level": 40000
+}

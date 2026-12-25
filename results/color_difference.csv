@@ -1,0 +1,225 @@
+palette,cvd_model,vision,pair,dE00
+standard,machado,normal,0.5m未満 | 0.5〜3m,20.55
+standard,machado,normal,0.5〜3m | 3〜5m,14.527
+standard,machado,normal,3〜5m | 5〜10m,9.266
+standard,machado,normal,5〜10m | 10〜20m,18.5
+standard,machado,normal,10〜20m | 20m以上,7.979
+standard,machado,normal,min_all_pairs,7.979
+standard,machado,protan,0.5m未満 | 0.5〜3m,11.57
+standard,machado,protan,0.5〜3m | 3〜5m,8.921
+standard,machado,protan,3〜5m | 5〜10m,9.093
+standard,machado,protan,5〜10m | 10〜20m,26.517
+standard,machado,protan,10〜20m | 20m以上,6.629
+standard,machado,protan,min_all_pairs,6.629
+standard,machado,deutan,0.5m未満 | 0.5〜3m,8.7
+standard,machado,deutan,0.5〜3m | 3〜5m,5.51
+standard,machado,deutan,3〜5m | 5〜10m,7.677
+standard,machado,deutan,5〜10m | 10〜20m,26.765
+standard,machado,deutan,10〜20m | 20m以上,9.872
+standard,machado,deutan,min_all_pairs,5.51
+standard,machado,tritan,0.5m未満 | 0.5〜3m,11.316
+standard,machado,tritan,0.5〜3m | 3〜5m,9.238
+standard,machado,tritan,3〜5m | 5〜10m,10.22
+standard,machado,tritan,5〜10m | 10〜20m,3.425
+standard,machado,tritan,10〜20m | 20m以上,5.78
+standard,machado,tritan,min_all_pairs,3.425
+standard,machado,gray,0.5m未満 | 0.5〜3m,3.767
+standard,machado,gray,0.5〜3m | 3〜5m,5.236
+standard,machado,gray,3〜5m | 5〜10m,6.546
+standard,machado,gray,5〜10m | 10〜20m,1.96
+standard,machado,gray,10〜20m | 20m以上,3.337
+standard,machado,gray,min_all_pairs,1.96
+standard,vienot,protan,0.5m未満 | 0.5〜3m,11.774
+standard,vienot,protan,0.5〜3m | 3〜5m,9.54
+standard,vienot,protan,3〜5m | 5〜10m,9.225
+standard,vienot,protan,5〜10m | 10〜20m,29.259
+standard,vienot,protan,10〜20m | 20m以上,6.985
+standard,vienot,protan,min_all_pairs,6.985
+standard,vienot,deutan,0.5m未満 | 0.5〜3m,9.035
+standard,vienot,deutan,0.5〜3m | 3〜5m,5.604
+standard,vienot,deutan,3〜5m | 5〜10m,7.915
+standard,vienot,deutan,5〜10m | 10〜20m,30.35
+standard,vienot,deutan,10〜20m | 20m以上,10.21
+standard,vienot,deutan,min_all_pairs,5.604
+proposal_A,machado,normal,0.5m未満 | 0.5〜3m,21.044
+proposal_A,machado,normal,0.5〜3m | 3〜5m,18.651
+proposal_A,machado,normal,3〜5m | 5〜10m,12.441
+proposal_A,machado,normal,5〜10m | 10〜20m,21.358
+proposal_A,machado,normal,10〜20m | 20m以上,13.584
+proposal_A,machado,normal,min_all_pairs,12.441
+proposal_A,machado,protan,0.5m未満 | 0.5〜3m,13.4
+proposal_A,machado,protan,0.5〜3m | 3〜5m,15.881
+proposal_A,machado,protan,3〜5m | 5〜10m,14.174
+proposal_A,machado,protan,5〜10m | 10〜20m,24.419
+proposal_A,machado,protan,10〜20m | 20m以上,12.748
+proposal_A,machado,protan,min_all_pairs,12.748
+proposal_A,machado,deutan,0.5m未満 | 0.5〜3m,10.736
+proposal_A,machado,deutan,0.5〜3m | 3〜5m,10.959
+proposal_A,machado,deutan,3〜5m | 5〜10m,12.741
+proposal_A,machado,deutan,5〜10m | 10〜20m,29.376
+proposal_A,machado,deutan,10〜20m | 20m以上,10.956
+proposal_A,machado,deutan,min_all_pairs,10.736
+proposal_A,machado,tritan,0.5m未満 | 0.5〜3m,11.512
+proposal_A,machado,tritan,0.5〜3m | 3〜5m,10.885
+proposal_A,machado,tritan,3〜5m | 5〜10m,10.713
+proposal_A,machado,tritan,5〜10m | 10〜20m,14.272
+proposal_A,machado,tritan,10〜20m | 20m以上,10.816
+proposal_A,machado,tritan,min_all_pairs,10.713
+proposal_A,machado,gray,0.5m未満 | 0.5〜3m,3.834
+proposal_A,machado,gray,0.5〜3m | 3〜5m,7.492
+proposal_A,machado,gray,3〜5m | 5〜10m,5.494
+proposal_A,machado,gray,5〜10m | 10〜20m,2.428
+proposal_A,machado,gray,10〜20m | 20m以上,5.885
+proposal_A,machado,gray,min_all_pairs,2.428
+proposal_A,vienot,protan,0.5m未満 | 0.5〜3m,13.611
+proposal_A,vienot,protan,0.5〜3m | 3〜5m,17.513
+proposal_A,vienot,protan,3〜5m | 5〜10m,14.889
+proposal_A,vienot,protan,5〜10m | 10〜20m,26.619
+proposal_A,vienot,protan,10〜20m | 20m以上,14.179
+proposal_A,vienot,protan,min_all_pairs,13.611
+proposal_A,vienot,deutan,0.5m未満 | 0.5〜3m,11.156
+proposal_A,vienot,deutan,0.5〜3m | 3〜5m,11.421
+proposal_A,vienot,deutan,3〜5m | 5〜10m,13.465
+proposal_A,vienot,deutan,5〜10m | 10〜20m,33.098
+proposal_A,vienot,deutan,10〜20m | 20m以上,11.199
+proposal_A,vienot,deutan,min_all_pairs,11.156
+proposal_B,machado,normal,0.5m未満 | 0.5〜3m,21.709
+proposal_B,machado,normal,0.5〜3m | 3〜5m,15.93
+proposal_B,machado,normal,3〜5m | 5〜10m,9.893
+proposal_B,machado,normal,5〜10m | 10〜20m,19.468
+proposal_B,machado,normal,10〜20m | 20m以上,11.151
+proposal_B,machado,normal,min_all_pairs,9.893
+proposal_B,machado,protan,0.5m未満 | 0.5〜3m,13.202
+proposal_B,machado,protan,0.5〜3m | 3〜5m,10.811
+proposal_B,machado,protan,3〜5m | 5〜10m,10.243
+proposal_B,machado,protan,5〜10m | 10〜20m,27.513
+proposal_B,machado,protan,10〜20m | 20m以上,8.989
+proposal_B,machado,protan,min_all_pairs,8.989
+proposal_B,machado,deutan,0.5m未満 | 0.5〜3m,10.589
+proposal_B,machado,deutan,0.5〜3m | 3〜5m,7.342
+proposal_B,machado,deutan,3〜5m | 5〜10m,8.452
+proposal_B,machado,deutan,5〜10m | 10〜20m,26.434
+proposal_B,machado,deutan,10〜20m | 20m以上,13.358
+proposal_B,machado,deutan,min_all_pairs,7.342
+proposal_B,machado,tritan,0.5m未満 | 0.5〜3m,17.742
+proposal_B,machado,tritan,0.5〜3m | 3〜5m,10.605
+proposal_B,machado,tritan,3〜5m | 5〜10m,10.095
+proposal_B,machado,tritan,5〜10m | 10〜20m,7.989
+proposal_B,machado,tritan,10〜20m | 20m以上,9.452
+proposal_B,machado,tritan,min_all_pairs,7.989
+proposal_B,machado,gray,0.5m未満 | 0.5〜3m,7.34
+proposal_B,machado,gray,0.5〜3m | 3〜5m,7.354
+proposal_B,machado,gray,3〜5m | 5〜10m,7.338
+proposal_B,machado,gray,5〜10m | 10〜20m,7.343
+proposal_B,machado,gray,10〜20m | 20m以上,7.377
+proposal_B,machado,gray,min_all_pairs,7.338
+proposal_B,vienot,protan,0.5m未満 | 0.5〜3m,13.668
+proposal_B,vienot,protan,0.5〜3m | 3〜5m,11.446
+proposal_B,vienot,protan,3〜5m | 5〜10m,10.4
+proposal_B,vienot,protan,5〜10m | 10〜20m,30.563
+proposal_B,vienot,protan,10〜20m | 20m以上,9.567
+proposal_B,vienot,protan,min_all_pairs,9.567
+proposal_B,vienot,deutan,0.5m未満 | 0.5〜3m,10.833
+proposal_B,vienot,deutan,0.5〜3m | 3〜5m,7.42
+proposal_B,vienot,deutan,3〜5m | 5〜10m,8.709
+proposal_B,vienot,deutan,5〜10m | 10〜20m,29.655
+proposal_B,vienot,deutan,10〜20m | 20m以上,13.638
+proposal_B,vienot,deutan,min_all_pairs,7.42
+ylorrd,machado,normal,0.5m未満 | 0.5〜3m,12.629
+ylorrd,machado,normal,0.5〜3m | 3〜5m,12.793
+ylorrd,machado,normal,3〜5m | 5〜10m,12.536
+ylorrd,machado,normal,5〜10m | 10〜20m,19.881
+ylorrd,machado,normal,10〜20m | 20m以上,16.125
+ylorrd,machado,normal,min_all_pairs,12.536
+ylorrd,machado,protan,0.5m未満 | 0.5〜3m,9.537
+ylorrd,machado,protan,0.5〜3m | 3〜5m,8.251
+ylorrd,machado,protan,3〜5m | 5〜10m,8.258
+ylorrd,machado,protan,5〜10m | 10〜20m,19.93
+ylorrd,machado,protan,10〜20m | 20m以上,14.986
+ylorrd,machado,protan,min_all_pairs,8.251
+ylorrd,machado,deutan,0.5m未満 | 0.5〜3m,9.014
+ylorrd,machado,deutan,0.5〜3m | 3〜5m,6.298
+ylorrd,machado,deutan,3〜5m | 5〜10m,5.332
+ylorrd,machado,deutan,5〜10m | 10〜20m,11.307
+ylorrd,machado,deutan,10〜20m | 20m以上,15.448
+ylorrd,machado,deutan,min_all_pairs,5.332
+ylorrd,machado,tritan,0.5m未満 | 0.5〜3m,16.57
+ylorrd,machado,tritan,0.5〜3m | 3〜5m,11.31
+ylorrd,machado,tritan,3〜5m | 5〜10m,9.195
+ylorrd,machado,tritan,5〜10m | 10〜20m,14.399
+ylorrd,machado,tritan,10〜20m | 20m以上,11.135
+ylorrd,machado,tritan,min_all_pairs,9.195
+ylorrd,machado,gray,0.5m未満 | 0.5〜3m,6.36
+ylorrd,machado,gray,0.5〜3m | 3〜5m,6.598
+ylorrd,machado,gray,3〜5m | 5〜10m,6.268
+ylorrd,machado,gray,5〜10m | 10〜20m,13.644
+ylorrd,machado,gray,10〜20m | 20m以上,13.84
+ylorrd,machado,gray,min_all_pairs,6.268
+ylorrd,vienot,protan,0.5m未満 | 0.5〜3m,8.649
+ylorrd,vienot,protan,0.5〜3m | 3〜5m,8.3
+ylorrd,vienot,protan,3〜5m | 5〜10m,8.581
+ylorrd,vienot,protan,5〜10m | 10〜20m,21.175
+ylorrd,vienot,protan,10〜20m | 20m以上,15.082
+ylorrd,vienot,protan,min_all_pairs,8.3
+ylorrd,vienot,deutan,0.5m未満 | 0.5〜3m,8.193
+ylorrd,vienot,deutan,0.5〜3m | 3〜5m,6.462
+ylorrd,vienot,deutan,3〜5m | 5〜10m,5.387
+ylorrd,vienot,deutan,5〜10m | 10〜20m,11.414
+ylorrd,vienot,deutan,10〜20m | 20m以上,15.343
+ylorrd,vienot,deutan,min_all_pairs,5.387
+standard_detailed8,machado,normal,0.3m未満 | 0.3〜0.5m,2.036
+standard_detailed8,machado,normal,0.3〜0.5m | 0.5〜1m,7.913
+standard_detailed8,machado,normal,0.5〜1m | 1〜3m,13.546
+standard_detailed8,machado,normal,1〜3m | 3〜5m,14.527
+standard_detailed8,machado,normal,3〜5m | 5〜10m,9.266
+standard_detailed8,machado,normal,5〜10m | 10〜20m,18.5
+standard_detailed8,machado,normal,10〜20m | 20m以上,7.979
+standard_detailed8,machado,normal,min_all_pairs,2.036
+standard_detailed8,machado,protan,0.3m未満 | 0.3〜0.5m,3.195
+standard_detailed8,machado,protan,0.3〜0.5m | 0.5〜1m,4.304
+standard_detailed8,machado,protan,0.5〜1m | 1〜3m,8.301
+standard_detailed8,machado,protan,1〜3m | 3〜5m,8.921
+standard_detailed8,machado,protan,3〜5m | 5〜10m,9.093
+standard_detailed8,machado,protan,5〜10m | 10〜20m,26.517
+standard_detailed8,machado,protan,10〜20m | 20m以上,6.629
+standard_detailed8,machado,protan,min_all_pairs,3.195
+standard_detailed8,machado,deutan,0.3m未満 | 0.3〜0.5m,3.096
+standard_detailed8,machado,deutan,0.3〜0.5m | 0.5〜1m,3.22
+standard_detailed8,machado,deutan,0.5〜1m | 1〜3m,6.57
+standard_detailed8,machado,deutan,1〜3m | 3〜5m,5.51
+standard_detailed8,machado,deutan,3〜5m | 5〜10m,7.677
+standard_detailed8,machado,deutan,5〜10m | 10〜20m,26.765
+standard_detailed8,machado,deutan,10〜20m | 20m以上,9.872
+standard_detailed8,machado,deutan,min_all_pairs,3.096
+standard_detailed8,machado,tritan,0.3m未満 | 0.3〜0.5m,4.781
+standard_detailed8,machado,tritan,0.3〜0.5m | 0.5〜1m,8.268
+standard_detailed8,machado,tritan,0.5〜1m | 1〜3m,3.423
+standard_detailed8,machado,tritan,1〜3m | 3〜5m,9.238
+standard_detailed8,machado,tritan,3〜5m | 5〜10m,10.22
+standard_detailed8,machado,tritan,5〜10m | 10〜20m,3.425
+standard_detailed8,machado,tritan,10〜20m | 20m以上,5.78
+standard_detailed8,machado,tritan,min_all_pairs,3.423
+standard_detailed8,machado,gray,0.3m未満 | 0.3〜0.5m,1.948
+standard_detailed8,machado,gray,0.3〜0.5m | 0.5〜1m,3.067
+standard_detailed8,machado,gray,0.5〜1m | 1〜3m,0.7
+standard_detailed8,machado,gray,1〜3m | 3〜5m,5.236
+standard_detailed8,machado,gray,3〜5m | 5〜10m,6.546
+standard_detailed8,machado,gray,5〜10m | 10〜20m,1.96
+standard_detailed8,machado,gray,10〜20m | 20m以上,3.337
+standard_detailed8,machado,gray,min_all_pairs,0.7
+standard_detailed8,vienot,protan,0.3m未満 | 0.3〜0.5m,1.999
+standard_detailed8,vienot,protan,0.3〜0.5m | 0.5〜1m,4.486
+standard_detailed8,vienot,protan,0.5〜1m | 1〜3m,8.326
+standard_detailed8,vienot,protan,1〜3m | 3〜5m,9.54
+standard_detailed8,vienot,protan,3〜5m | 5〜10m,9.225
+standard_detailed8,vienot,protan,5〜10m | 10〜20m,29.259
+standard_detailed8,vienot,protan,10〜20m | 20m以上,6.985
+standard_detailed8,vienot,protan,min_all_pairs,1.999
+standard_detailed8,vienot,deutan,0.3m未満 | 0.3〜0.5m,1.935
+standard_detailed8,vienot,deutan,0.3〜0.5m | 0.5〜1m,3.272
+standard_detailed8,vienot,deutan,0.5〜1m | 1〜3m,6.781
+standard_detailed8,vienot,deutan,1〜3m | 3〜5m,5.604
+standard_detailed8,vienot,deutan,3〜5m | 5〜10m,7.915
+standard_detailed8,vienot,deutan,5〜10m | 10〜20m,30.35
+standard_detailed8,vienot,deutan,10〜20m | 20m以上,10.21
+standard_detailed8,vienot,deutan,min_all_pairs,1.935
