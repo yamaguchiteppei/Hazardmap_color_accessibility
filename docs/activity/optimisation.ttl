@@ -1,0 +1,11 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> a prov:Activity ;
+    rdfs:label "Search for more distinguishable palettes close to the standard"@en,
+        "標準配色に近いまま見分けやすい配色の探索"@ja ;
+    rdfs:comment "研究の設計、コード、文章の作成に生成AI (Claude) を使用。"@ja ;
+    rdfs:seeAlso <https://github.com/yamaguchiteppei/Hazardmap_color_accessibility> ;
+    prov:used <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasAssociatedWith <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator> .
+

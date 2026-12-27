@@ -1,0 +1,24 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 20m以上"@ja ;
+    schema:color "#dc7adc" ;
+    hz:blue 220 ;
+    hz:contrastWithBlack 7.9 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> ;
+    hz:green 122 ;
+    hz:lightness 65.2 ;
+    hz:order 8 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 220 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay> a hz:OverlayColor ;
+    hz:blue 187 ;
+    hz:green 0 ;
+    hz:red 187 ;
+    hz:transparency 122 .
+

@@ -1,0 +1,349 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hz:ComparisonOnly a hz:PaletteStatus ;
+    rdfs:label "For comparison only"@en,
+        "比較用"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:KsjDepthRankCode a rdfs:Datatype ;
+    rdfs:label "Depth rank code of National Land Numerical Information"@en,
+        "国土数値情報の浸水ランクコード"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:OfficialGuideline a hz:PaletteStatus ;
+    rdfs:label "Published in an official guideline"@en,
+        "公的な手引きの配色"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:ResearchProposal a hz:PaletteStatus ;
+    rdfs:label "Research proposal"@en,
+        "研究による提案"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:assumedNoise a qb:DimensionProperty,
+        rdf:Property ;
+    rdfs:label "Assumed perceptual noise (OKLab x100)"@en,
+        "仮定した知覚ノイズ（OKLab×100）"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:basemapGray a qb:DimensionProperty,
+        rdf:Property ;
+    rdfs:label "Basemap gray level (255 is white)"@en,
+        "下地の明るさ（255が白）"@ja ;
+    rdfs:comment "RGBが等しい灰色の値。"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:blue a owl:DatatypeProperty ;
+    rdfs:label "Blue (0-255)"@en,
+        "B (0-255)"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:classPair a qb:DimensionProperty,
+        rdf:Property ;
+    rdfs:label "Pair of classes compared"@en,
+        "比べた2区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:ClassPair .
+
+hz:classScheme a owl:ObjectProperty ;
+    rdfs:label "Class scheme used"@en,
+        "使っている区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range skos:ConceptScheme .
+
+hz:classShift a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Shift in classes (positive is deeper)"@en,
+        "区分のずれ（正は深い側）"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:colors a owl:ObjectProperty ;
+    rdfs:label "Colours, shallowest first"@en,
+        "色のリスト（浅い順）"@ja ;
+    rdfs:domain hz:Palette ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range rdf:List .
+
+hz:contrastWithBlack a owl:DatatypeProperty ;
+    rdfs:label "Contrast ratio with black text"@en,
+        "黒文字とのコントラスト比"@ja ;
+    rdfs:domain hz:LegendColor ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:deeperClass a owl:ObjectProperty ;
+    rdfs:label "Deeper class"@en,
+        "深い側の区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:DepthClass .
+
+hz:deltaE2000 a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Colour difference CIEDE2000"@en,
+        "色差 CIEDE2000"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:depth a owl:DatatypeProperty ;
+    rdfs:label "Depth (m)"@en,
+        "深さ（m）"@ja ;
+    rdfs:domain hz:DepthThreshold ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:depthClass a qb:DimensionProperty,
+        owl:ObjectProperty ;
+    rdfs:label "Depth class"@en,
+        "浸水深の区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:DepthClass .
+
+hz:errorRate a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Misreading rate under the assumed noise"@en,
+        "別の区分に読む確率（仮定下）"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:green a owl:DatatypeProperty ;
+    rdfs:label "Green (0-255)"@en,
+        "G (0-255)"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:ksjDepthRankCode a owl:DatatypeProperty ;
+    rdfs:label "Depth rank code in National Land Numerical Information"@en,
+        "国土数値情報の浸水ランクコード"@ja ;
+    rdfs:domain hz:DepthClass ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:string .
+
+hz:leastDistinguishablePair a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Least distinguishable pair"@en,
+        "最も見分けにくい2区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:ClassPair .
+
+hz:legendPalette a owl:ObjectProperty ;
+    rdfs:label "Palette used by the layer"@en,
+        "凡例に使われている配色"@ja ;
+    rdfs:domain hz:TileLayer ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:Palette .
+
+hz:lightness a owl:DatatypeProperty ;
+    rdfs:label "Lightness L*"@en,
+        "明度 L*"@ja ;
+    rdfs:domain hz:LegendColor ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:linearRgbMatrix a owl:DatatypeProperty ;
+    rdfs:label "3x3 matrix applied to linear RGB, row-major"@en,
+        "線形RGBに掛ける3×3行列（行優先）"@ja ;
+    rdfs:domain hz:ViewingCondition ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:string .
+
+hz:maxDepthExclusive a owl:DatatypeProperty ;
+    rdfs:label "Upper bound, exclusive (m)"@en,
+        "上限（未満、m）"@ja ;
+    rdfs:domain hz:DepthClass ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:maxZoom a owl:DatatypeProperty ;
+    rdfs:label "Maximum zoom"@en,
+        "最大ズーム"@ja ;
+    rdfs:domain hz:TileLayer ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:meanShiftFromStandard a owl:DatatypeProperty ;
+    rdfs:label "Mean change from the standard (CIEDE2000)"@en,
+        "標準配色からの平均変更量（CIEDE2000）"@ja ;
+    rdfs:domain hz:Palette ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:minDepthInclusive a owl:DatatypeProperty ;
+    rdfs:label "Lower bound, inclusive (m)"@en,
+        "下限（以上、m）"@ja ;
+    rdfs:domain hz:DepthClass ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:minZoom a owl:DatatypeProperty ;
+    rdfs:label "Minimum zoom"@en,
+        "最小ズーム"@ja ;
+    rdfs:domain hz:TileLayer ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:missed3mRate a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Rate of reading 3 m or more as under 3 m"@en,
+        "3m以上を3m未満と読む確率（仮定下）"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:nearestLegendClass a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Class with the nearest legend colour"@en,
+        "最も近い色の凡例区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:DepthClass .
+
+hz:nextDeeper a owl:ObjectProperty ;
+    rdfs:label "Next deeper class"@en,
+        "次に深い区分"@ja ;
+    rdfs:domain hz:DepthClass ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:DepthClass .
+
+hz:order a owl:DatatypeProperty ;
+    rdfs:label "Order from shallowest"@en,
+        "浅い順の番号"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:overlay a owl:ObjectProperty ;
+    rdfs:label "Overlay colour"@en,
+        "地図に重ねるときの半透明色"@ja ;
+    rdfs:domain hz:LegendColor ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:OverlayColor .
+
+hz:palette a qb:DimensionProperty,
+        owl:ObjectProperty ;
+    rdfs:label "Palette"@en,
+        "配色"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:Palette .
+
+hz:red a owl:DatatypeProperty ;
+    rdfs:label "Red (0-255)"@en,
+        "R (0-255)"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:shallowerClass a owl:ObjectProperty ;
+    rdfs:label "Shallower class"@en,
+        "浅い側の区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:DepthClass .
+
+hz:simulationModel a qb:DimensionProperty,
+        rdf:Property ;
+    rdfs:label "Simulation model"@en,
+        "計算モデル"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:SimulationModel .
+
+hz:status a owl:ObjectProperty ;
+    rdfs:label "Status"@en,
+        "配色の位置づけ"@ja ;
+    rdfs:domain hz:Palette ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:PaletteStatus .
+
+hz:tileUrlTemplate a owl:DatatypeProperty ;
+    rdfs:label "Tile URL template"@en,
+        "タイルのURL"@ja ;
+    rdfs:domain hz:TileLayer ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:string .
+
+hz:transparency a owl:DatatypeProperty ;
+    rdfs:label "Transparency (0-255, larger is clearer)"@en,
+        "透過率 (0-255、大きいほど透ける)"@ja ;
+    rdfs:domain hz:OverlayColor ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:integer .
+
+hz:underestimateRate a qb:MeasureProperty,
+        rdf:Property ;
+    rdfs:label "Underestimate rate under the assumed noise"@en,
+        "浅い区分に読む確率（仮定下）"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range xsd:decimal .
+
+hz:viewingCondition a qb:DimensionProperty,
+        rdf:Property ;
+    rdfs:label "Viewing condition"@en,
+        "見え方"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:range hz:ViewingCondition .
+
+hz:DepthThreshold a owl:Class ;
+    rdfs:label "Depth threshold"@en,
+        "浸水深の境目"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:SimulationModel a owl:Class ;
+    rdfs:label "Simulation model"@en,
+        "見え方を計算するモデル"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:ClassPair a owl:Class ;
+    rdfs:label "Pair of depth classes"@en,
+        "浸水深区分の組"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:OverlayColor a owl:Class ;
+    rdfs:label "Semi-transparent overlay colour"@en,
+        "地図に重ねる半透明色"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:ViewingCondition a owl:Class ;
+    rdfs:label "Viewing condition"@en,
+        "見え方の条件"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:subClassOf skos:Concept .
+
+hz:LegendColor a owl:Class ;
+    rdfs:label "Legend colour"@en,
+        "凡例の1色"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:PaletteStatus a owl:Class ;
+    rdfs:label "Palette status"@en,
+        "配色の位置づけ"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:TileLayer a owl:Class ;
+    rdfs:label "Map tile layer"@en,
+        "地図タイル"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:subClassOf dcat:Dataset .
+
+hz:Palette a owl:Class ;
+    rdfs:label "Legend palette"@en,
+        "凡例の配色"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> .
+
+hz:DepthClass a owl:Class ;
+    rdfs:label "Flood depth class"@en,
+        "浸水深の区分"@ja ;
+    rdfs:isDefinedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> ;
+    rdfs:subClassOf skos:Concept .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns> a owl:Ontology ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Flood depth legend vocabulary"@en,
+        "浸水深凡例の語彙"@ja ;
+    owl:versionInfo "1.0.0" .
+

@@ -1,0 +1,2568 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.02 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0122 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.1345 ;
+    hz:missed3mRate 0.001 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0809 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.2605 ;
+    hz:missed3mRate 0.0118 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.1565 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.373 ;
+    hz:missed3mRate 0.0302 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.2232 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.4598 ;
+    hz:missed3mRate 0.0467 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.2739 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.5223 ;
+    hz:missed3mRate 0.0614 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3105 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.6036 ;
+    hz:missed3mRate 0.0858 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3588 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6538 ;
+    hz:missed3mRate 0.1106 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3882 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.luminance.grayscale.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6885 ;
+    hz:missed3mRate 0.1363 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.4086 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0345 ;
+    hz:missed3mRate 0.0021 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0209 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1662 ;
+    hz:missed3mRate 0.0176 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0993 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.3036 ;
+    hz:missed3mRate 0.0379 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.181 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.4084 ;
+    hz:missed3mRate 0.0552 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2428 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4846 ;
+    hz:missed3mRate 0.0713 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2891 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5816 ;
+    hz:missed3mRate 0.0995 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3479 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6421 ;
+    hz:missed3mRate 0.1275 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.384 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6829 ;
+    hz:missed3mRate 0.1538 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.4085 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0007 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0005 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0452 ;
+    hz:missed3mRate 0.0002 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0273 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1438 ;
+    hz:missed3mRate 0.0056 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0855 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2547 ;
+    hz:missed3mRate 0.0197 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1509 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3534 ;
+    hz:missed3mRate 0.036 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2088 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4315 ;
+    hz:missed3mRate 0.0493 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2537 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5383 ;
+    hz:missed3mRate 0.072 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3173 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6046 ;
+    hz:missed3mRate 0.0925 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3571 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.649 ;
+    hz:missed3mRate 0.1149 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3838 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.1038 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0623 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.1669 ;
+    hz:missed3mRate 0.0003 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1034 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.2463 ;
+    hz:missed3mRate 0.006 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1534 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.3417 ;
+    hz:missed3mRate 0.0201 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2085 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.4269 ;
+    hz:missed3mRate 0.0357 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2555 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4932 ;
+    hz:missed3mRate 0.0488 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2924 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5819 ;
+    hz:missed3mRate 0.071 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3425 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6366 ;
+    hz:missed3mRate 0.0941 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3747 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.machado2009.tritanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6746 ;
+    hz:missed3mRate 0.1181 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3969 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0001 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0253 ;
+    hz:missed3mRate 0.0003 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0155 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1111 ;
+    hz:missed3mRate 0.0059 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.066 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2219 ;
+    hz:missed3mRate 0.0201 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1316 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3249 ;
+    hz:missed3mRate 0.0358 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1917 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4079 ;
+    hz:missed3mRate 0.0489 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.2408 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5212 ;
+    hz:missed3mRate 0.0712 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3078 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5919 ;
+    hz:missed3mRate 0.0924 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3499 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.none.normal.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.64 ;
+    hz:missed3mRate 0.1139 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3787 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0001 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0325 ;
+    hz:missed3mRate 0.0022 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0198 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1583 ;
+    hz:missed3mRate 0.0179 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0946 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2938 ;
+    hz:missed3mRate 0.0384 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1748 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3998 ;
+    hz:missed3mRate 0.0555 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2375 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.478 ;
+    hz:missed3mRate 0.0713 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2851 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5785 ;
+    hz:missed3mRate 0.0995 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3459 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6396 ;
+    hz:missed3mRate 0.1276 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3824 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6815 ;
+    hz:missed3mRate 0.154 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.4063 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0006 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0004 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0381 ;
+    hz:missed3mRate 0.0001 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0228 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1255 ;
+    hz:missed3mRate 0.0045 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0744 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2289 ;
+    hz:missed3mRate 0.0175 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1355 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3262 ;
+    hz:missed3mRate 0.0327 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1924 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4073 ;
+    hz:missed3mRate 0.0463 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.24 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5184 ;
+    hz:missed3mRate 0.0687 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3053 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5885 ;
+    hz:missed3mRate 0.0881 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3469 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#mlit-standard6.vienot1999.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6357 ;
+    hz:missed3mRate 0.1088 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3754 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0075 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0046 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0826 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0491 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.19 ;
+    hz:missed3mRate 0.0015 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.1139 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.3005 ;
+    hz:missed3mRate 0.0081 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.1792 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3924 ;
+    hz:missed3mRate 0.0192 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.235 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4631 ;
+    hz:missed3mRate 0.0306 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.2771 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5587 ;
+    hz:missed3mRate 0.0543 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3342 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.6179 ;
+    hz:missed3mRate 0.0791 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3694 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.luminance.grayscale.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6589 ;
+    hz:missed3mRate 0.1049 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3933 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0171 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0106 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.1105 ;
+    hz:missed3mRate 0.002 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.067 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2345 ;
+    hz:missed3mRate 0.0098 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.141 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3398 ;
+    hz:missed3mRate 0.0212 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2043 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4207 ;
+    hz:missed3mRate 0.0347 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.253 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5303 ;
+    hz:missed3mRate 0.0632 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3184 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5996 ;
+    hz:missed3mRate 0.0911 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3593 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6476 ;
+    hz:missed3mRate 0.1193 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3882 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0186 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.011 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0859 ;
+    hz:missed3mRate 0.0008 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.051 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1831 ;
+    hz:missed3mRate 0.0053 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1084 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2829 ;
+    hz:missed3mRate 0.0142 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1678 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3685 ;
+    hz:missed3mRate 0.0244 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2187 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4911 ;
+    hz:missed3mRate 0.0454 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2928 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.568 ;
+    hz:missed3mRate 0.0673 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3386 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6206 ;
+    hz:missed3mRate 0.0904 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3699 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.005 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0031 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0529 ;
+    hz:missed3mRate 0.0019 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0315 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1523 ;
+    hz:missed3mRate 0.0102 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0906 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2626 ;
+    hz:missed3mRate 0.0227 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1555 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3588 ;
+    hz:missed3mRate 0.0355 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2117 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4937 ;
+    hz:missed3mRate 0.0603 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.292 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5764 ;
+    hz:missed3mRate 0.0844 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3417 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.machado2009.tritanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6313 ;
+    hz:missed3mRate 0.1089 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3742 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0006 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0004 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0225 ;
+    hz:missed3mRate 0.0009 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0136 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0944 ;
+    hz:missed3mRate 0.006 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0567 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1931 ;
+    hz:missed3mRate 0.015 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1166 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2897 ;
+    hz:missed3mRate 0.0255 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1743 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4361 ;
+    hz:missed3mRate 0.0469 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.2619 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5306 ;
+    hz:missed3mRate 0.0699 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3184 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.none.normal.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5951 ;
+    hz:missed3mRate 0.0942 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3562 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0129 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.008 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0986 ;
+    hz:missed3mRate 0.0022 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0597 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.2203 ;
+    hz:missed3mRate 0.0104 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1322 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.3283 ;
+    hz:missed3mRate 0.0225 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1971 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.4117 ;
+    hz:missed3mRate 0.0359 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2467 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.5257 ;
+    hz:missed3mRate 0.063 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3148 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.597 ;
+    hz:missed3mRate 0.0912 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3574 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6462 ;
+    hz:missed3mRate 0.118 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3865 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0128 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0075 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0674 ;
+    hz:missed3mRate 0.0006 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.04 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1556 ;
+    hz:missed3mRate 0.0044 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0919 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2523 ;
+    hz:missed3mRate 0.0122 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1489 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3385 ;
+    hz:missed3mRate 0.0221 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2007 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4675 ;
+    hz:missed3mRate 0.0417 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2782 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5494 ;
+    hz:missed3mRate 0.0619 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3271 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-a.vienot1999.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.6049 ;
+    hz:missed3mRate 0.0839 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3604 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0029 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0017 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0414 ;
+    hz:missed3mRate 0.0023 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0252 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.127 ;
+    hz:missed3mRate 0.0109 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0766 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2243 ;
+    hz:missed3mRate 0.0236 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.1339 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3103 ;
+    hz:missed3mRate 0.036 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.1848 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4371 ;
+    hz:missed3mRate 0.0577 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.26 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5206 ;
+    hz:missed3mRate 0.0763 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3095 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.luminance.grayscale.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5775 ;
+    hz:missed3mRate 0.0943 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3433 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0013 ;
+    hz:missed3mRate 0.0001 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0008 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0333 ;
+    hz:missed3mRate 0.0037 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0201 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1183 ;
+    hz:missed3mRate 0.015 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0716 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2195 ;
+    hz:missed3mRate 0.0284 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1314 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3078 ;
+    hz:missed3mRate 0.0416 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1838 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4385 ;
+    hz:missed3mRate 0.0658 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2615 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5228 ;
+    hz:missed3mRate 0.0871 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3124 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5813 ;
+    hz:missed3mRate 0.107 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3476 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0038 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0024 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0357 ;
+    hz:missed3mRate 0.0009 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0215 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1034 ;
+    hz:missed3mRate 0.0062 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0621 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1882 ;
+    hz:missed3mRate 0.0167 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1127 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2719 ;
+    hz:missed3mRate 0.0281 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1614 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4029 ;
+    hz:missed3mRate 0.0486 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2389 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4914 ;
+    hz:missed3mRate 0.0668 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2915 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5532 ;
+    hz:missed3mRate 0.083 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3284 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0016 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0289 ;
+    hz:missed3mRate 0.0015 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0177 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1007 ;
+    hz:missed3mRate 0.009 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0603 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1915 ;
+    hz:missed3mRate 0.0211 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1138 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2776 ;
+    hz:missed3mRate 0.0333 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1648 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4115 ;
+    hz:missed3mRate 0.0545 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2446 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5012 ;
+    hz:missed3mRate 0.0724 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2976 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.machado2009.tritanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5632 ;
+    hz:missed3mRate 0.0893 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3346 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0009 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0006 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0225 ;
+    hz:missed3mRate 0.0013 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0138 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0872 ;
+    hz:missed3mRate 0.0076 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0525 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1734 ;
+    hz:missed3mRate 0.0187 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.103 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2574 ;
+    hz:missed3mRate 0.0306 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1532 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3918 ;
+    hz:missed3mRate 0.0516 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.2323 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4837 ;
+    hz:missed3mRate 0.0695 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.287 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.none.normal.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5473 ;
+    hz:missed3mRate 0.0868 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.3252 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0014 ;
+    hz:missed3mRate 0.0001 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0008 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0329 ;
+    hz:missed3mRate 0.0038 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.02 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1166 ;
+    hz:missed3mRate 0.0155 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0707 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.2154 ;
+    hz:missed3mRate 0.029 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1287 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.3033 ;
+    hz:missed3mRate 0.0422 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1812 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4345 ;
+    hz:missed3mRate 0.0656 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2591 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.5196 ;
+    hz:missed3mRate 0.0856 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3099 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5786 ;
+    hz:missed3mRate 0.1054 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3457 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0037 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0023 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0329 ;
+    hz:missed3mRate 0.0007 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0199 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0923 ;
+    hz:missed3mRate 0.0053 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0553 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.17 ;
+    hz:missed3mRate 0.0149 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1015 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2493 ;
+    hz:missed3mRate 0.026 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1479 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3799 ;
+    hz:missed3mRate 0.0464 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2249 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4718 ;
+    hz:missed3mRate 0.064 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2795 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#proposal-b.vienot1999.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5355 ;
+    hz:missed3mRate 0.0794 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3175 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0009 ;
+    hz:missed3mRate 0.0001 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0006 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0216 ;
+    hz:missed3mRate 0.0038 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0129 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.079 ;
+    hz:missed3mRate 0.0153 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0475 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.154 ;
+    hz:missed3mRate 0.0292 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.0926 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2304 ;
+    hz:missed3mRate 0.0422 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.138 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3592 ;
+    hz:missed3mRate 0.0674 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.2156 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4508 ;
+    hz:missed3mRate 0.0896 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.2705 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.luminance.grayscale.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.517 ;
+    hz:missed3mRate 0.11 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:underestimateRate 0.3111 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0034 ;
+    hz:missed3mRate 0.0003 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0019 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0428 ;
+    hz:missed3mRate 0.007 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0256 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1188 ;
+    hz:missed3mRate 0.0214 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0711 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.201 ;
+    hz:missed3mRate 0.0365 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1206 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2776 ;
+    hz:missed3mRate 0.0511 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1664 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.4003 ;
+    hz:missed3mRate 0.0783 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2406 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.486 ;
+    hz:missed3mRate 0.1037 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2928 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.548 ;
+    hz:missed3mRate 0.126 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.331 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0001 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0081 ;
+    hz:missed3mRate 0.0013 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0049 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0455 ;
+    hz:missed3mRate 0.0075 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0274 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1066 ;
+    hz:missed3mRate 0.0187 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0641 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.1767 ;
+    hz:missed3mRate 0.0305 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.106 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3043 ;
+    hz:missed3mRate 0.0528 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.182 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.401 ;
+    hz:missed3mRate 0.0738 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2405 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.4717 ;
+    hz:missed3mRate 0.0929 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2832 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0001 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0089 ;
+    hz:missed3mRate 0.0012 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0054 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0526 ;
+    hz:missed3mRate 0.0072 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0315 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1264 ;
+    hz:missed3mRate 0.018 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.0752 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2076 ;
+    hz:missed3mRate 0.0296 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.1235 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3471 ;
+    hz:missed3mRate 0.0517 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2069 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4458 ;
+    hz:missed3mRate 0.0716 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.2654 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.machado2009.tritanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5159 ;
+    hz:missed3mRate 0.0898 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:underestimateRate 0.3077 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0002 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0002 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.012 ;
+    hz:missed3mRate 0.0024 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0071 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0577 ;
+    hz:missed3mRate 0.0116 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.0346 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1256 ;
+    hz:missed3mRate 0.0247 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.075 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.1988 ;
+    hz:missed3mRate 0.0374 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1186 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3283 ;
+    hz:missed3mRate 0.0609 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.1958 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.4241 ;
+    hz:missed3mRate 0.0829 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.2537 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.none.normal.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.4944 ;
+    hz:missed3mRate 0.1029 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:underestimateRate 0.2964 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0027 ;
+    hz:missed3mRate 0.0003 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0016 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0351 ;
+    hz:missed3mRate 0.0065 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.021 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.1038 ;
+    hz:missed3mRate 0.0205 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0624 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.1829 ;
+    hz:missed3mRate 0.0352 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1098 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.2607 ;
+    hz:missed3mRate 0.0495 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1561 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.3867 ;
+    hz:missed3mRate 0.0752 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2314 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.474 ;
+    hz:missed3mRate 0.0988 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2845 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.deuteranopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.5389 ;
+    hz:missed3mRate 0.1206 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.3244 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s0_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 0.5 ;
+    hz:errorRate 0.0 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s1> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.0 ;
+    hz:errorRate 0.0001 ;
+    hz:missed3mRate 0.0 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0001 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s1_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 1.5 ;
+    hz:errorRate 0.0055 ;
+    hz:missed3mRate 0.0011 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0033 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s2> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.0 ;
+    hz:errorRate 0.0355 ;
+    hz:missed3mRate 0.0068 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0212 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s2_5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 2.5 ;
+    hz:errorRate 0.0906 ;
+    hz:missed3mRate 0.0175 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.0546 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s3> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 3.0 ;
+    hz:errorRate 0.1566 ;
+    hz:missed3mRate 0.0291 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.094 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s4> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 4.0 ;
+    hz:errorRate 0.2836 ;
+    hz:missed3mRate 0.0507 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.1693 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s5> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 5.0 ;
+    hz:errorRate 0.3819 ;
+    hz:missed3mRate 0.0711 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2287 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#ylorrd6.vienot1999.protanopia.s6> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    hz:assumedNoise 6.0 ;
+    hz:errorRate 0.4549 ;
+    hz:missed3mRate 0.0892 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:underestimateRate 0.2725 ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d1> a qb:ComponentSpecification ;
+    qb:dimension hz:palette ;
+    qb:order 1 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d2> a qb:ComponentSpecification ;
+    qb:dimension hz:viewingCondition ;
+    qb:order 2 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d3> a qb:ComponentSpecification ;
+    qb:dimension hz:simulationModel ;
+    qb:order 3 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d4> a qb:ComponentSpecification ;
+    qb:dimension hz:assumedNoise ;
+    qb:order 4 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m1> a qb:ComponentSpecification ;
+    qb:measure hz:errorRate .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m2> a qb:ComponentSpecification ;
+    qb:measure hz:underestimateRate .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m3> a qb:ComponentSpecification ;
+    qb:measure hz:missed3mRate .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#structure> a qb:DataStructureDefinition ;
+    qb:component <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#d4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#m3> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> a qb:DataSet ;
+    dcterms:issued "2026-12-28"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Simulated legend matching"@en,
+        "凡例との照合の計算結果"@ja ;
+    qb:structure <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading#structure> ;
+    rdfs:comment "知覚ノイズは実測値ではなく仮定値です。確率は実際の誤読率ではなく、配色どうしの比較に使ってください。"@ja .
+

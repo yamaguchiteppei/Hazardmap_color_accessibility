@@ -1,0 +1,17 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> a hz:Palette ;
+    rdfs:label "ColorBrewer YlOrRd (for comparison)"@en,
+        "ColorBrewer YlOrRd（比較用）"@ja ;
+    dcterms:rights "This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."@en ;
+    dcterms:source <https://colorbrewer2.org/> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors> ;
+    hz:status hz:ComparisonOnly .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6> ) .
+

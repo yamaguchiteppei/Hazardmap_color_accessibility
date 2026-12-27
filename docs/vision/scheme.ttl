@@ -1,0 +1,6 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> a skos:ConceptScheme ;
+    skos:prefLabel "Viewing conditions"@en,
+        "地図の見え方の条件"@ja .
+

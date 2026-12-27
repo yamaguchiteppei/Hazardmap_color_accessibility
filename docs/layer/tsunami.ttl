@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/tsunami> a dcat:Dataset,
+        hz:TileLayer ;
+    dcterms:publisher "国土交通省・国土地理院 ハザードマップポータルサイト"@ja ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    dcterms:subject ndlsh:001348030 ;
+    dcterms:title "Tsunami inundation, Kasaneru Hazard Map tiles"@en,
+        "津波浸水想定 重ねるハザードマップ"@ja ;
+    rdfs:comment "津波では、浸水深に代えて基準水位が使われることがあります。"@ja ;
+    dcat:landingPage <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    hz:legendPalette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:maxZoom 17 ;
+    hz:minZoom 2 ;
+    hz:tileUrlTemplate "https://disaportaldata.gsi.go.jp/raster/04_tsunami_newlegend_data/{z}/{x}/{y}.png" .
+

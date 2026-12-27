@@ -1,0 +1,20 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> a hz:Palette ;
+    rdfs:label "Proposed palette B (also considers grayscale)"@en,
+        "提案配色B（白黒コピーも考慮）"@ja ;
+    rdfs:comment "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"@ja ;
+    prov:wasDerivedFrom <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasGeneratedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors> ;
+    hz:meanShiftFromStandard 6.0 ;
+    hz:status hz:ResearchProposal .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6> ) .
+

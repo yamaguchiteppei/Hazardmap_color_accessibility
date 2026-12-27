@@ -1,0 +1,317 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.luminance.grayscale> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 0.700 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 3.096 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 3.195 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.tritanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 3.423 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.none.normal> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 2.036 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.vienot1999.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 1.935 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.vienot1999.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 1.999 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.luminance.grayscale> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 1.960 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 5.510 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 6.629 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.tritanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 3.425 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.none.normal> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 7.979 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.vienot1999.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 5.604 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.vienot1999.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 6.985 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.luminance.grayscale> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 2.428 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 10.736 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 12.748 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.tritanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 10.713 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.none.normal> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 12.441 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.vienot1999.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 11.156 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.vienot1999.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 13.611 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.luminance.grayscale> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 7.338 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 7.342 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 8.989 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.tritanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 7.989 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.none.normal> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 9.893 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.vienot1999.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 7.420 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.vienot1999.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 9.567 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.luminance.grayscale> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 6.268 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 5.332 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 8.251 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.tritanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 9.195 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.none.normal> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 12.536 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.vienot1999.deuteranopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 5.387 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.vienot1999.protanopia> a qb:Observation ;
+    qb:dataSet <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> ;
+    hz:deltaE2000 8.300 ;
+    hz:leastDistinguishablePair <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:simulationModel <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> ;
+    hz:viewingCondition <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d1> a qb:ComponentSpecification ;
+    qb:dimension hz:palette ;
+    qb:order 1 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d2> a qb:ComponentSpecification ;
+    qb:dimension hz:viewingCondition ;
+    qb:order 2 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d3> a qb:ComponentSpecification ;
+    qb:dimension hz:simulationModel ;
+    qb:order 3 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m1> a qb:ComponentSpecification ;
+    qb:measure hz:deltaE2000 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m2> a qb:ComponentSpecification ;
+    qb:measure hz:leastDistinguishablePair .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#structure> a qb:DataStructureDefinition ;
+    qb:component <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m2> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable> a qb:DataSet ;
+    dcterms:issued "2026-12-28"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Least distinguishable pair of classes"@en,
+        "最も見分けにくい2区分"@ja ;
+    qb:structure <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#structure> .
+

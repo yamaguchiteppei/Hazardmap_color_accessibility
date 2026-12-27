@@ -1,0 +1,17 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 20m以上"@ja ;
+    schema:color "#bd0026" ;
+    hz:blue 38 ;
+    hz:contrastWithBlack 3.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 0 ;
+    hz:lightness 39.5 ;
+    hz:order 6 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 189 .
+

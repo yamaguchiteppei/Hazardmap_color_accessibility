@@ -1,0 +1,331 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all",
+"@type": [
+"dcat:Dataset",
+"void:Dataset"
+],
+"dcat:distribution": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld"
+}
+],
+"dcat:landingPage": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/"
+},
+"dcterms:creator": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator"
+},
+"dcterms:description": {
+"@language": "ja",
+"@value": "洪水ハザードマップの凡例（浸水深の区分と色）と、色覚特性ごとの見分けやすさの計算結果をつないだデータです。"
+},
+"dcterms:hasPart": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/color-difference"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/basemap"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading"
+}
+],
+"dcterms:issued": {
+"@type": "xsd:date",
+"@value": "2026-12-28"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+},
+"dcterms:source": [
+{
+"@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+},
+{
+"@id": "https://github.com/yamaguchiteppei/Hazardmap_color_accessibility"
+},
+{
+"@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+},
+{
+"@id": "https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf"
+},
+{
+"@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+}
+],
+"dcterms:subject": [
+{
+"@id": "ndlsh:00562820"
+},
+{
+"@id": "ndlsh:00570954"
+},
+{
+"@id": "ndlsh:00571545"
+},
+{
+"@id": "ndlsh:001348030"
+}
+],
+"dcterms:title": [
+{
+"@language": "ja",
+"@value": "浸水深凡例LOD"
+},
+{
+"@language": "en",
+"@value": "Flood Depth Legend LOD"
+}
+],
+"owl:versionInfo": "1.0.0",
+"void:exampleResource": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+}
+],
+"void:triples": 26285,
+"void:uriSpace": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/",
+"void:vocabulary": [
+{
+"@id": "dcat:"
+},
+{
+"@id": "prov:"
+},
+{
+"@id": "dcterms:"
+},
+{
+"@id": "skos:"
+},
+{
+"@id": "qb:"
+}
+]
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+}
+]
+}

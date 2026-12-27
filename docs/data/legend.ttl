@@ -1,0 +1,1147 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all> a void:Dataset,
+        dcat:Dataset ;
+    dcterms:creator <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator> ;
+    dcterms:description "洪水ハザードマップの凡例（浸水深の区分と色）と、色覚特性ごとの見分けやすさの計算結果をつないだデータです。"@ja ;
+    dcterms:hasPart <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/basemap>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/color-difference>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading> ;
+    dcterms:issued "2026-12-28"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html>,
+        <https://github.com/yamaguchiteppei/Hazardmap_color_accessibility>,
+        <https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf>,
+        <https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf>,
+        <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    dcterms:subject ndlsh:001348030,
+        ndlsh:00562820,
+        ndlsh:00570954,
+        ndlsh:00571545 ;
+    dcterms:title "Flood Depth Legend LOD"@en,
+        "浸水深凡例LOD"@ja ;
+    void:exampleResource <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> ;
+    void:triples 26285 ;
+    void:uriSpace "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/" ;
+    void:vocabulary dcterms:,
+        qb:,
+        skos:,
+        dcat:,
+        prov: ;
+    owl:versionInfo "1.0.0" ;
+    dcat:distribution <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl> ;
+    dcat:landingPage <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l1> a dcat:Dataset,
+        hz:TileLayer ;
+    dcterms:publisher "国土交通省・国土地理院 ハザードマップポータルサイト"@ja ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    dcterms:subject ndlsh:001348030 ;
+    dcterms:title "Flood inundation (design scale), Kasaneru Hazard Map tiles"@en,
+        "洪水浸水想定区域（計画規模） 重ねるハザードマップ"@ja ;
+    dcat:landingPage <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    hz:legendPalette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:maxZoom 17 ;
+    hz:minZoom 2 ;
+    hz:tileUrlTemplate "https://disaportaldata.gsi.go.jp/raster/01_flood_l1_shinsuishin_newlegend_data/{z}/{x}/{y}.png" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/ksj-a31a> a dcat:Dataset ;
+    dcterms:conformsTo <https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf> ;
+    dcterms:publisher "国土交通省"@ja ;
+    dcterms:subject ndlsh:00566917 ;
+    dcterms:title "国土数値情報 洪水浸水想定区域（河川単位）"@ja ;
+    rdfs:comment "浸水ランクコード1〜6が、depth/rank1〜rank6に対応します。"@ja ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/storm-surge> a dcat:Dataset,
+        hz:TileLayer ;
+    dcterms:publisher "国土交通省・国土地理院 ハザードマップポータルサイト"@ja ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    dcterms:subject ndlsh:001348030 ;
+    dcterms:title "Storm surge inundation, Kasaneru Hazard Map tiles"@en,
+        "高潮浸水想定区域 重ねるハザードマップ"@ja ;
+    dcat:landingPage <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    hz:legendPalette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:maxZoom 17 ;
+    hz:minZoom 2 ;
+    hz:tileUrlTemplate "https://disaportaldata.gsi.go.jp/raster/03_hightide_l2_shinsuishin_data/{z}/{x}/{y}.png" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/tsunami> a dcat:Dataset,
+        hz:TileLayer ;
+    dcterms:publisher "国土交通省・国土地理院 ハザードマップポータルサイト"@ja ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    dcterms:subject ndlsh:001348030 ;
+    dcterms:title "Tsunami inundation, Kasaneru Hazard Map tiles"@en,
+        "津波浸水想定 重ねるハザードマップ"@ja ;
+    rdfs:comment "津波では、浸水深に代えて基準水位が使われることがあります。"@ja ;
+    dcat:landingPage <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    hz:legendPalette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:maxZoom 17 ;
+    hz:minZoom 2 ;
+    hz:tileUrlTemplate "https://disaportaldata.gsi.go.jp/raster/04_tsunami_newlegend_data/{z}/{x}/{y}.png" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> a hz:SimulationModel ;
+    rdfs:label "Luminance-preserving grayscale conversion"@en,
+        "輝度を保つ白黒化（白黒コピーの理想化）"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> a hz:SimulationModel ;
+    rdfs:label "Machado et al. (2009) simulation, severity 1.0"@en,
+        "Machadoら (2009) の色覚シミュレーション"@ja ;
+    dcterms:source <https://doi.org/10.1109/TVCG.2009.113> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> a hz:SimulationModel ;
+    rdfs:label "No simulation"@en,
+        "変換なし"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> a hz:SimulationModel ;
+    rdfs:label "Viénot et al. (1999) simulation"@en,
+        "Viénotら (1999) の色覚シミュレーション"@ja ;
+    dcterms:bibliographicCitation "Viénot, F., Brettel, H. & Mollon, J. D. (1999). Digital video colourmaps for checking the legibility of displays by dichromats. Color Research & Application, 24(4), 243-252."@en .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/0_5m> a hz:DepthThreshold ;
+    rdfs:label "0.5 m depth threshold"@en,
+        "浸水深 0.5m の境目"@ja ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf> ;
+    qudt:hasUnit unit:M ;
+    rdfs:comment "About the height of the ground floor"@en,
+        "1階の床の高さに相当"@ja ;
+    hz:deeperClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:depth 0.5 ;
+    hz:shallowerClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/3m> a hz:DepthThreshold ;
+    rdfs:label "3 m depth threshold"@en,
+        "浸水深 3m の境目"@ja ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf> ;
+    qudt:hasUnit unit:M ;
+    rdfs:comment "About the underside of the second floor"@en,
+        "2階の床下に相当"@ja ;
+    hz:deeperClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:depth 3.0 ;
+    hz:shallowerClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/5m> a hz:DepthThreshold ;
+    rdfs:label "5 m depth threshold"@en,
+        "浸水深 5m の境目"@ja ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf> ;
+    qudt:hasUnit unit:M ;
+    rdfs:comment "Second floor of an ordinary house is submerged"@en,
+        "一般的な家屋の2階が水没"@ja ;
+    hz:deeperClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:depth 5.0 ;
+    hz:shallowerClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> a skos:Concept,
+        hz:ViewingCondition ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Grayscale print"@en,
+        "白黒印刷"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> a skos:Concept,
+        hz:ViewingCondition ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Normal colour vision"@en,
+        "一般色覚"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia> a skos:Concept,
+        hz:ViewingCondition ;
+    dcterms:subject ndlsh:00570954 ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Protanopia"@en,
+        "1型色覚（2色覚）"@ja ;
+    skos:relatedMatch obo:DOID_13910,
+        obo:HP_0011522,
+        obo:MONDO_0010565 ;
+    hz:linearRgbMatrix "0.152286 1.052583 -0.204868 0.114503 0.786281 0.099216 -0.003882 -0.048116 1.051998" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia> a skos:Concept,
+        hz:ViewingCondition ;
+    dcterms:subject ndlsh:00570954 ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Tritanopia"@en,
+        "3型色覚（2色覚）"@ja ;
+    skos:relatedMatch obo:DOID_11661,
+        obo:HP_0000552,
+        obo:MONDO_0008610 ;
+    hz:linearRgbMatrix "1.255528 -0.076749 -0.178779 -0.078411 0.930809 0.147602 0.004733 0.691367 0.3039" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl> a dcat:Distribution ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2> a dcat:Dataset,
+        hz:TileLayer ;
+    dcterms:publisher "国土交通省・国土地理院 ハザードマップポータルサイト"@ja ;
+    dcterms:source <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    dcterms:subject ndlsh:001348030 ;
+    dcterms:title "Flood inundation (maximum assumed scale), Kasaneru Hazard Map tiles"@en,
+        "洪水浸水想定区域（想定最大規模） 重ねるハザードマップ"@ja ;
+    rdfs:comment "2026-12-28に東京都江東区付近と愛媛県大洲市付近の2枚のタイルで、3〜5mと10〜20mの色が標準配色と一致することを確認。"@ja ;
+    dcat:landingPage <https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html> ;
+    hz:legendPalette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:maxZoom 17 ;
+    hz:minZoom 2 ;
+    hz:tileUrlTemplate "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8> ) .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 0.3m未満"@ja ;
+    schema:color "#ffffb3" ;
+    hz:blue 179 ;
+    hz:contrastWithBlack 20.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1> ;
+    hz:green 255 ;
+    hz:lightness 98.4 ;
+    hz:order 1 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 255 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 0.3〜0.5m"@ja ;
+    schema:color "#f7f5a9" ;
+    hz:blue 169 ;
+    hz:contrastWithBlack 18.6 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2> ;
+    hz:green 245 ;
+    hz:lightness 95.1 ;
+    hz:order 2 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 247 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2#overlay> a hz:OverlayColor ;
+    hz:blue 8 ;
+    hz:green 226 ;
+    hz:red 232 ;
+    hz:transparency 166 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 0.5〜1m"@ja ;
+    schema:color "#f8e1a6" ;
+    hz:blue 166 ;
+    hz:contrastWithBlack 16.3 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3> ;
+    hz:green 225 ;
+    hz:lightness 90.1 ;
+    hz:order 3 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 248 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 169 ;
+    hz:red 236 ;
+    hz:transparency 166 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 1〜3m"@ja ;
+    schema:color "#ffd8c0" ;
+    hz:blue 192 ;
+    hz:contrastWithBlack 15.8 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4> ;
+    hz:green 216 ;
+    hz:lightness 89.0 ;
+    hz:order 4 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4#overlay> a hz:OverlayColor ;
+    hz:blue 45 ;
+    hz:green 125 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 3〜5m"@ja ;
+    schema:color "#ffb7b7" ;
+    hz:blue 183 ;
+    hz:contrastWithBlack 12.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5> ;
+    hz:green 183 ;
+    hz:lightness 81.0 ;
+    hz:order 5 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5#overlay> a hz:OverlayColor ;
+    hz:blue 13 ;
+    hz:green 13 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 5〜10m"@ja ;
+    schema:color "#ff9191" ;
+    hz:blue 145 ;
+    hz:contrastWithBlack 9.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6> ;
+    hz:green 145 ;
+    hz:lightness 71.9 ;
+    hz:order 6 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 0 ;
+    hz:red 255 ;
+    hz:transparency 145 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 10〜20m"@ja ;
+    schema:color "#f285c9" ;
+    hz:blue 201 ;
+    hz:contrastWithBlack 9.0 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7> ;
+    hz:green 133 ;
+    hz:lightness 69.4 ;
+    hz:order 7 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 242 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7#overlay> a hz:OverlayColor ;
+    hz:blue 142 ;
+    hz:green 0 ;
+    hz:red 228 ;
+    hz:transparency 135 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8> a hz:LegendColor ;
+    rdfs:label "国の標準配色（詳細8段階） 20m以上"@ja ;
+    schema:color "#dc7adc" ;
+    hz:blue 220 ;
+    hz:contrastWithBlack 7.9 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> ;
+    hz:green 122 ;
+    hz:lightness 65.2 ;
+    hz:order 8 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> ;
+    hz:red 220 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay> a hz:OverlayColor ;
+    hz:blue 187 ;
+    hz:green 0 ;
+    hz:red 187 ;
+    hz:transparency 122 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6> ) .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 0.5m未満"@ja ;
+    schema:color "#f7f5a9" ;
+    hz:blue 169 ;
+    hz:contrastWithBlack 18.6 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    hz:green 245 ;
+    hz:lightness 95.1 ;
+    hz:order 1 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 247 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1#overlay> a hz:OverlayColor ;
+    hz:blue 8 ;
+    hz:green 226 ;
+    hz:red 232 ;
+    hz:transparency 166 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 0.5〜3m"@ja ;
+    schema:color "#ffd8c0" ;
+    hz:blue 192 ;
+    hz:contrastWithBlack 15.8 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:green 216 ;
+    hz:lightness 89.0 ;
+    hz:order 2 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2#overlay> a hz:OverlayColor ;
+    hz:blue 45 ;
+    hz:green 125 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3#overlay> a hz:OverlayColor ;
+    hz:blue 13 ;
+    hz:green 13 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 5〜10m"@ja ;
+    schema:color "#ff9191" ;
+    hz:blue 145 ;
+    hz:contrastWithBlack 9.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:green 145 ;
+    hz:lightness 71.9 ;
+    hz:order 4 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 0 ;
+    hz:red 255 ;
+    hz:transparency 145 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 10〜20m"@ja ;
+    schema:color "#f285c9" ;
+    hz:blue 201 ;
+    hz:contrastWithBlack 9.0 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    hz:green 133 ;
+    hz:lightness 69.4 ;
+    hz:order 5 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 242 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5#overlay> a hz:OverlayColor ;
+    hz:blue 142 ;
+    hz:green 0 ;
+    hz:red 228 ;
+    hz:transparency 135 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 20m以上"@ja ;
+    schema:color "#dc7adc" ;
+    hz:blue 220 ;
+    hz:contrastWithBlack 7.9 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 122 ;
+    hz:lightness 65.2 ;
+    hz:order 6 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 220 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6#overlay> a hz:OverlayColor ;
+    hz:blue 187 ;
+    hz:green 0 ;
+    hz:red 187 ;
+    hz:transparency 122 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6> ) .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 0.5m未満"@ja ;
+    schema:color "#fbf8a4" ;
+    hz:blue 164 ;
+    hz:contrastWithBlack 19.1 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    hz:green 248 ;
+    hz:lightness 96.1 ;
+    hz:order 1 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 251 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 235 ;
+    hz:red 244 ;
+    hz:transparency 164 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 0.5〜3m"@ja ;
+    schema:color "#ffdbc5" ;
+    hz:blue 197 ;
+    hz:contrastWithBlack 16.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:green 219 ;
+    hz:lightness 89.8 ;
+    hz:order 2 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2#overlay> a hz:OverlayColor ;
+    hz:blue 60 ;
+    hz:green 134 ;
+    hz:red 255 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 3〜5m"@ja ;
+    schema:color "#f2b1c0" ;
+    hz:blue 192 ;
+    hz:contrastWithBlack 11.8 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:green 177 ;
+    hz:lightness 78.5 ;
+    hz:order 3 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 242 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay> a hz:OverlayColor ;
+    hz:blue 49 ;
+    hz:green 0 ;
+    hz:red 212 ;
+    hz:transparency 177 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 5〜10m"@ja ;
+    schema:color "#ff8d8d" ;
+    hz:blue 141 ;
+    hz:contrastWithBlack 9.4 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:green 141 ;
+    hz:lightness 71.0 ;
+    hz:order 4 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 0 ;
+    hz:red 255 ;
+    hz:transparency 141 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 10〜20m"@ja ;
+    schema:color "#c497c4" ;
+    hz:blue 196 ;
+    hz:contrastWithBlack 8.6 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    hz:green 151 ;
+    hz:lightness 67.9 ;
+    hz:order 5 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 196 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5#overlay> a hz:OverlayColor ;
+    hz:blue 130 ;
+    hz:green 34 ;
+    hz:red 130 ;
+    hz:transparency 135 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6> a hz:LegendColor ;
+    rdfs:label "提案配色A（カラー表示向け） 20m以上"@ja ;
+    schema:color "#d06bdb" ;
+    hz:blue 219 ;
+    hz:contrastWithBlack 6.8 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 107 ;
+    hz:lightness 60.8 ;
+    hz:order 6 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> ;
+    hz:red 208 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6#overlay> a hz:OverlayColor ;
+    hz:blue 193 ;
+    hz:green 0 ;
+    hz:red 174 ;
+    hz:transparency 107 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6> ) .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 0.5m未満"@ja ;
+    schema:color "#ffffb2" ;
+    hz:blue 178 ;
+    hz:contrastWithBlack 20.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    hz:green 255 ;
+    hz:lightness 98.4 ;
+    hz:order 1 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1#overlay> a hz:OverlayColor ;
+    hz:blue 34 ;
+    hz:green 255 ;
+    hz:red 255 ;
+    hz:transparency 166 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 0.5〜3m"@ja ;
+    schema:color "#f7d1b9" ;
+    hz:blue 185 ;
+    hz:contrastWithBlack 14.8 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:green 209 ;
+    hz:lightness 86.4 ;
+    hz:order 2 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 247 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2#overlay> a hz:OverlayColor ;
+    hz:blue 20 ;
+    hz:green 101 ;
+    hz:red 228 ;
+    hz:transparency 179 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 3〜5m"@ja ;
+    schema:color "#f0a8a9" ;
+    hz:blue 169 ;
+    hz:contrastWithBlack 10.9 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:green 168 ;
+    hz:lightness 75.7 ;
+    hz:order 3 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 240 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3#overlay> a hz:OverlayColor ;
+    hz:blue 3 ;
+    hz:green 0 ;
+    hz:red 211 ;
+    hz:transparency 168 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 5〜10m"@ja ;
+    schema:color "#ee8181" ;
+    hz:blue 129 ;
+    hz:contrastWithBlack 8.1 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:green 129 ;
+    hz:lightness 66.1 ;
+    hz:order 4 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 238 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4#overlay> a hz:OverlayColor ;
+    hz:blue 0 ;
+    hz:green 0 ;
+    hz:red 221 ;
+    hz:transparency 129 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 10〜20m"@ja ;
+    schema:color "#d462a6" ;
+    hz:blue 166 ;
+    hz:contrastWithBlack 6.1 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    hz:green 98 ;
+    hz:lightness 57.5 ;
+    hz:order 5 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 212 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5#overlay> a hz:OverlayColor ;
+    hz:blue 110 ;
+    hz:green 0 ;
+    hz:red 185 ;
+    hz:transparency 98 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 20m以上"@ja ;
+    schema:color "#b150b3" ;
+    hz:blue 179 ;
+    hz:contrastWithBlack 4.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 80 ;
+    hz:lightness 49.9 ;
+    hz:order 6 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 177 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay> a hz:OverlayColor ;
+    hz:blue 144 ;
+    hz:green 0 ;
+    hz:red 141 ;
+    hz:transparency 80 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6> ) .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 0.5m未満"@ja ;
+    schema:color "#ffffb2" ;
+    hz:blue 178 ;
+    hz:contrastWithBlack 20.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    hz:green 255 ;
+    hz:lightness 98.4 ;
+    hz:order 1 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/2> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 0.5〜3m"@ja ;
+    schema:color "#fed976" ;
+    hz:blue 118 ;
+    hz:contrastWithBlack 15.4 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:green 217 ;
+    hz:lightness 88.0 ;
+    hz:order 2 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 254 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/3> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 3〜5m"@ja ;
+    schema:color "#feb24c" ;
+    hz:blue 76 ;
+    hz:contrastWithBlack 11.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:green 178 ;
+    hz:lightness 78.1 ;
+    hz:order 3 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 254 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/4> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 5〜10m"@ja ;
+    schema:color "#fd8d3c" ;
+    hz:blue 60 ;
+    hz:contrastWithBlack 9.1 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:green 141 ;
+    hz:lightness 69.7 ;
+    hz:order 4 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 253 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/5> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 10〜20m"@ja ;
+    schema:color "#f03b20" ;
+    hz:blue 32 ;
+    hz:contrastWithBlack 5.4 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    hz:green 59 ;
+    hz:lightness 53.8 ;
+    hz:order 5 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 240 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6> a hz:LegendColor ;
+    rdfs:label "ColorBrewer YlOrRd（比較用） 20m以上"@ja ;
+    schema:color "#bd0026" ;
+    hz:blue 38 ;
+    hz:contrastWithBlack 3.2 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 0 ;
+    hz:lightness 39.5 ;
+    hz:order 6 ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> ;
+    hz:red 189 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> a skos:Concept,
+        hz:ViewingCondition ;
+    dcterms:subject ndlsh:00570954 ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Deuteranopia"@en,
+        "2型色覚（2色覚）"@ja ;
+    skos:relatedMatch obo:HP_0011520,
+        wd:Q1201709 ;
+    hz:linearRgbMatrix "0.367322 0.860646 -0.227968 0.280085 0.672501 0.047413 -0.01182 0.04294 0.968881" .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator> a foaf:Person ;
+    foaf:homepage <https://yamaguchiteppei.github.io/homepage/> ;
+    foaf:name "Teppei Yamaguchi"@en,
+        "山口 哲平"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> a prov:Activity ;
+    rdfs:label "Search for more distinguishable palettes close to the standard"@en,
+        "標準配色に近いまま見分けやすい配色の探索"@ja ;
+    rdfs:comment "研究の設計、コード、文章の作成に生成AI (Claude) を使用。"@ja ;
+    rdfs:seeAlso <https://github.com/yamaguchiteppei/Hazardmap_color_accessibility> ;
+    prov:used <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasAssociatedWith <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:broadMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "under 0.3 m"@en,
+        "0.3m未満"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 0.3 ;
+    hz:minDepthInclusive 0.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2> ;
+    hz:order 1 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3> a hz:LegendColor ;
+    rdfs:label "国の標準配色（6段階） 3〜5m"@ja ;
+    schema:color "#ffb7b7" ;
+    hz:blue 183 ;
+    hz:contrastWithBlack 12.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:green 183 ;
+    hz:lightness 81.0 ;
+    hz:order 3 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    hz:red 255 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:exactMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "10 m to under 20 m"@en,
+        "10〜20m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 20.0 ;
+    hz:minDepthInclusive 10.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> ;
+    hz:order 7 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:exactMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "20 m or more"@en,
+        "20m以上"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:minDepthInclusive 20.0 ;
+    hz:order 8 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:broadMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "0.3 m to under 0.5 m"@en,
+        "0.3〜0.5m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 0.5 ;
+    hz:minDepthInclusive 0.3 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3> ;
+    hz:order 2 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:broadMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "0.5 m to under 1 m"@en,
+        "0.5〜1m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 1.0 ;
+    hz:minDepthInclusive 0.5 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4> ;
+    hz:order 3 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:broadMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "1 m to under 3 m"@en,
+        "1〜3m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 3.0 ;
+    hz:minDepthInclusive 1.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5> ;
+    hz:order 4 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:exactMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "5 m to under 10 m"@en,
+        "5〜10m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 10.0 ;
+    hz:minDepthInclusive 5.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7> ;
+    hz:order 6 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:exactMatch <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    skos:prefLabel "3 m to under 5 m"@en,
+        "3〜5m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:maxDepthExclusive 5.0 ;
+    hz:minDepthInclusive 3.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6> ;
+    hz:order 5 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> a skos:ConceptScheme ;
+    skos:prefLabel "Viewing conditions"@en,
+        "地図の見え方の条件"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> a hz:Palette ;
+    rdfs:label "Proposed palette A (for colour display)"@en,
+        "提案配色A（カラー表示向け）"@ja ;
+    rdfs:comment "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"@ja ;
+    prov:wasDerivedFrom <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasGeneratedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors> ;
+    hz:meanShiftFromStandard 3.99 ;
+    hz:status hz:ResearchProposal .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> a hz:Palette ;
+    rdfs:label "Proposed palette B (also considers grayscale)"@en,
+        "提案配色B（白黒コピーも考慮）"@ja ;
+    rdfs:comment "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"@ja ;
+    prov:wasDerivedFrom <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasGeneratedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors> ;
+    hz:meanShiftFromStandard 6.0 ;
+    hz:status hz:ResearchProposal .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6> a hz:Palette ;
+    rdfs:label "ColorBrewer YlOrRd (for comparison)"@en,
+        "ColorBrewer YlOrRd（比較用）"@ja ;
+    dcterms:rights "This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."@en ;
+    dcterms:source <https://colorbrewer2.org/> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors> ;
+    hz:status hz:ComparisonOnly .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "5"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "10 m to under 20 m"@en,
+        "10〜20m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "5" ;
+    hz:maxDepthExclusive 20.0 ;
+    hz:minDepthInclusive 10.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:order 5 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "6"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "20 m or more"@en,
+        "20m以上"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "6" ;
+    hz:minDepthInclusive 20.0 ;
+    hz:order 6 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "1"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "under 0.5 m"@en,
+        "0.5m未満"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "1" ;
+    hz:maxDepthExclusive 0.5 ;
+    hz:minDepthInclusive 0.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:order 1 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "4"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "5 m to under 10 m"@en,
+        "5〜10m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "4" ;
+    hz:maxDepthExclusive 10.0 ;
+    hz:minDepthInclusive 5.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5> ;
+    hz:order 4 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> a hz:Palette ;
+    rdfs:label "MLIT standard palette (detailed, 8 levels)"@en,
+        "国の標準配色（詳細8段階）"@ja ;
+    dcterms:source <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors> ;
+    hz:status hz:OfficialGuideline .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "2"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "0.5 m to under 3 m"@en,
+        "0.5〜3m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "2" ;
+    hz:maxDepthExclusive 3.0 ;
+    hz:minDepthInclusive 0.5 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:order 2 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "3"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "3 m to under 5 m"@en,
+        "3〜5m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "3" ;
+    hz:maxDepthExclusive 5.0 ;
+    hz:minDepthInclusive 3.0 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4> ;
+    hz:order 3 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> a hz:Palette ;
+    rdfs:label "MLIT standard palette (6 levels)"@en,
+        "国の標準配色（6段階）"@ja ;
+    dcterms:source <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6#colors> ;
+    hz:status hz:OfficialGuideline .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> a skos:ConceptScheme ;
+    dcterms:source <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    dcterms:subject ndlsh:001348030,
+        ndlsh:00571545 ;
+    skos:hasTopConcept <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> ;
+    skos:prefLabel "Flood depth classes (detailed, 8 levels)"@en,
+        "浸水深の区分（詳細8段階）"@ja .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> a skos:ConceptScheme ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf>,
+        <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    dcterms:subject ndlsh:001348030,
+        ndlsh:00571545 ;
+    skos:hasTopConcept <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    skos:prefLabel "Flood depth classes (standard, 6 levels)"@en,
+        "浸水深の区分（標準6段階）"@ja .
+

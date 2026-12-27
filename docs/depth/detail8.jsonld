@@ -1,0 +1,54 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8",
+"@type": [
+"hz:DepthClass",
+"skos:Concept"
+],
+"hz:minDepthInclusive": {
+"@type": "xsd:decimal",
+"@value": "20.0"
+},
+"hz:order": 8,
+"qudt:hasUnit": {
+"@id": "unit:M"
+},
+"skos:exactMatch": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+},
+"skos:inScheme": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+},
+"skos:prefLabel": [
+{
+"@language": "ja",
+"@value": "20m以上"
+},
+{
+"@language": "en",
+"@value": "20 m or more"
+}
+],
+"skos:topConceptOf": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+}
+}

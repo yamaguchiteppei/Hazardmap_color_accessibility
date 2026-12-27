@@ -1,0 +1,34 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance",
+"@type": "hz:SimulationModel",
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Luminance-preserving grayscale conversion"
+},
+{
+"@language": "ja",
+"@value": "輝度を保つ白黒化（白黒コピーの理想化）"
+}
+]
+}

@@ -1,0 +1,3031 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dcterms": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+  "ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+  "obo": "http://purl.obolibrary.org/obo/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "prov": "http://www.w3.org/ns/prov#",
+  "qb": "http://purl.org/linked-data/cube#",
+  "qudt": "http://qudt.org/schema/qudt/",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "schema": "https://schema.org/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "unit": "http://qudt.org/vocab/unit/",
+  "void": "http://rdfs.org/ns/void#",
+  "wd": "http://www.wikidata.org/entity/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2",
+   "@type": "hz:LegendColor",
+   "hz:blue": 192,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "15.8"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "hz:green": 216,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "89.0"
+   },
+   "hz:order": 2,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 0.5〜3m"
+   },
+   "schema:color": "#ffd8c0"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal",
+   "@type": [
+    "hz:ViewingCondition",
+    "skos:Concept"
+   ],
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "Normal colour vision"
+    },
+    {
+     "@language": "ja",
+     "@value": "一般色覚"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia",
+   "@type": [
+    "hz:ViewingCondition",
+    "skos:Concept"
+   ],
+   "dcterms:subject": {
+    "@id": "ndlsh:00570954"
+   },
+   "hz:linearRgbMatrix": "1.255528 -0.076749 -0.178779 -0.078411 0.930809 0.147602 0.004733 0.691367 0.3039",
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "Tritanopia"
+    },
+    {
+     "@language": "ja",
+     "@value": "3型色覚（2色覚）"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "obo:HP_0000552"
+    },
+    {
+     "@id": "obo:MONDO_0008610"
+    },
+    {
+     "@id": "obo:DOID_11661"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 20,
+   "hz:green": 101,
+   "hz:red": 228,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator",
+   "@type": "foaf:Person",
+   "foaf:homepage": {
+    "@id": "https://yamaguchiteppei.github.io/homepage/"
+   },
+   "foaf:name": [
+    {
+     "@language": "ja",
+     "@value": "山口 哲平"
+    },
+    {
+     "@language": "en",
+     "@value": "Teppei Yamaguchi"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4",
+   "@type": "hz:LegendColor",
+   "hz:blue": 145,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "hz:green": 145,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "71.9"
+   },
+   "hz:order": 4,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 5〜10m"
+   },
+   "schema:color": "#ff9191"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/storm-surge",
+   "@type": [
+    "dcat:Dataset",
+    "hz:TileLayer"
+   ],
+   "dcat:landingPage": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:publisher": {
+    "@language": "ja",
+    "@value": "国土交通省・国土地理院 ハザードマップポータルサイト"
+   },
+   "dcterms:source": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:subject": {
+    "@id": "ndlsh:001348030"
+   },
+   "dcterms:title": [
+    {
+     "@language": "ja",
+     "@value": "高潮浸水想定区域 重ねるハザードマップ"
+    },
+    {
+     "@language": "en",
+     "@value": "Storm surge inundation, Kasaneru Hazard Map tiles"
+    }
+   ],
+   "hz:legendPalette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:maxZoom": 17,
+   "hz:minZoom": 2,
+   "hz:tileUrlTemplate": "https://disaportaldata.gsi.go.jp/raster/03_hightide_l2_shinsuishin_data/{z}/{x}/{y}.png"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3",
+   "@type": "hz:LegendColor",
+   "hz:blue": 169,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "10.9"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "hz:green": 168,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "75.7"
+   },
+   "hz:order": 3,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 240,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 3〜5m"
+   },
+   "schema:color": "#f0a8a9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale",
+   "@type": [
+    "skos:Concept",
+    "hz:ViewingCondition"
+   ],
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "白黒印刷"
+    },
+    {
+     "@language": "en",
+     "@value": "Grayscale print"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 13,
+   "hz:green": 13,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 0,
+   "hz:red": 255,
+   "hz:transparency": 145
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none",
+   "@type": "hz:SimulationModel",
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "変換なし"
+    },
+    {
+     "@language": "en",
+     "@value": "No simulation"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia",
+   "@type": [
+    "skos:Concept",
+    "hz:ViewingCondition"
+   ],
+   "dcterms:subject": {
+    "@id": "ndlsh:00570954"
+   },
+   "hz:linearRgbMatrix": "0.367322 0.860646 -0.227968 0.280085 0.672501 0.047413 -0.01182 0.04294 0.968881",
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "2型色覚（2色覚）"
+    },
+    {
+     "@language": "en",
+     "@value": "Deuteranopia"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "wd:Q1201709"
+    },
+    {
+     "@id": "obo:HP_0011520"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance",
+   "@type": "hz:SimulationModel",
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Luminance-preserving grayscale conversion"
+    },
+    {
+     "@language": "ja",
+     "@value": "輝度を保つ白黒化（白黒コピーの理想化）"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 130,
+   "hz:green": 34,
+   "hz:red": 130,
+   "hz:transparency": 135
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 13,
+   "hz:green": 13,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6",
+   "@type": "skos:ConceptScheme",
+   "dcterms:source": [
+    {
+     "@id": "https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf"
+    },
+    {
+     "@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+    }
+   ],
+   "dcterms:subject": [
+    {
+     "@id": "ndlsh:001348030"
+    },
+    {
+     "@id": "ndlsh:00571545"
+    }
+   ],
+   "skos:hasTopConcept": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+    }
+   ],
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "浸水深の区分（標準6段階）"
+    },
+    {
+     "@language": "en",
+     "@value": "Flood depth classes (standard, 6 levels)"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:ksjDepthRankCode": "6",
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "20.0"
+   },
+   "hz:order": 6,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "6"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "20 m or more"
+    },
+    {
+     "@language": "ja",
+     "@value": "20m以上"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme",
+   "@type": "skos:ConceptScheme",
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "地図の見え方の条件"
+    },
+    {
+     "@language": "en",
+     "@value": "Viewing conditions"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6",
+   "@type": "hz:Palette",
+   "dcterms:source": {
+    "@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+   },
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "hz:colors": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6#colors"
+   },
+   "hz:status": {
+    "@id": "hz:OfficialGuideline"
+   },
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "国の標準配色（6段階）"
+    },
+    {
+     "@language": "en",
+     "@value": "MLIT standard palette (6 levels)"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1",
+   "@type": "hz:LegendColor",
+   "hz:blue": 164,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "19.1"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "hz:green": 248,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "96.1"
+   },
+   "hz:order": 1,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 251,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 0.5m未満"
+   },
+   "schema:color": "#fbf8a4"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8",
+   "@type": "hz:LegendColor",
+   "hz:blue": 220,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "7.9"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8"
+   },
+   "hz:green": 122,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "65.2"
+   },
+   "hz:order": 8,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 220,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 20m以上"
+   },
+   "schema:color": "#dc7adc"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 45,
+   "hz:green": 125,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "1.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.5"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4"
+   },
+   "hz:order": 3,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:broadMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "0.5〜1m"
+    },
+    {
+     "@language": "en",
+     "@value": "0.5 m to under 1 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6",
+   "@type": "hz:Palette",
+   "dcterms:rights": {
+    "@language": "en",
+    "@value": "This product includes color specifications and designs developed by Cynthia Brewer (http://colorbrewer.org/)."
+   },
+   "dcterms:source": {
+    "@id": "https://colorbrewer2.org/"
+   },
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "hz:colors": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors"
+   },
+   "hz:status": {
+    "@id": "hz:ComparisonOnly"
+   },
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "ColorBrewer YlOrRd（比較用）"
+    },
+    {
+     "@language": "en",
+     "@value": "ColorBrewer YlOrRd (for comparison)"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 34,
+   "hz:green": 255,
+   "hz:red": 255,
+   "hz:transparency": 166
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/4",
+   "@type": "hz:LegendColor",
+   "hz:blue": 60,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.1"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "hz:green": 141,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "69.7"
+   },
+   "hz:order": 4,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 253,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 5〜10m"
+   },
+   "schema:color": "#fd8d3c"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/2",
+   "@type": "hz:LegendColor",
+   "hz:blue": 118,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "15.4"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "hz:green": 217,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "88.0"
+   },
+   "hz:order": 2,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 254,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 0.5〜3m"
+   },
+   "schema:color": "#fed976"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors",
+   "rdf:first": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1"
+   },
+   "rdf:rest": {
+    "@list": [
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4",
+   "@type": "hz:LegendColor",
+   "hz:blue": 129,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "8.1"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "hz:green": 129,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "66.1"
+   },
+   "hz:order": 4,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 238,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 5〜10m"
+   },
+   "schema:color": "#ee8181"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2",
+   "@type": "hz:LegendColor",
+   "hz:blue": 185,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "14.8"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "hz:green": 209,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "86.4"
+   },
+   "hz:order": 2,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 247,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 0.5〜3m"
+   },
+   "schema:color": "#f7d1b9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors",
+   "rdf:first": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1"
+   },
+   "rdf:rest": {
+    "@list": [
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1",
+   "@type": "hz:LegendColor",
+   "hz:blue": 179,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "20.2"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1"
+   },
+   "hz:green": 255,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "98.4"
+   },
+   "hz:order": 1,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 0.3m未満"
+   },
+   "schema:color": "#ffffb3"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:ksjDepthRankCode": "5",
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "20.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "10.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "hz:order": 5,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "5"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "10〜20m"
+    },
+    {
+     "@language": "en",
+     "@value": "10 m to under 20 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6#colors",
+   "rdf:first": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1"
+   },
+   "rdf:rest": {
+    "@list": [
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/5m",
+   "@type": "hz:DepthThreshold",
+   "dcterms:source": {
+    "@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+   },
+   "hz:deeperClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6"
+    }
+   ],
+   "hz:depth": {
+    "@type": "xsd:decimal",
+    "@value": "5.0"
+   },
+   "hz:shallowerClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+    }
+   ],
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "rdfs:comment": [
+    {
+     "@language": "en",
+     "@value": "Second floor of an ordinary house is submerged"
+    },
+    {
+     "@language": "ja",
+     "@value": "一般的な家屋の2階が水没"
+    }
+   ],
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "5 m depth threshold"
+    },
+    {
+     "@language": "ja",
+     "@value": "浸水深 5m の境目"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6",
+   "@type": "hz:LegendColor",
+   "hz:blue": 38,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "3.2"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "hz:green": 0,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "39.5"
+   },
+   "hz:order": 6,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 189,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 20m以上"
+   },
+   "schema:color": "#bd0026"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6",
+   "@type": "hz:LegendColor",
+   "hz:blue": 220,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "7.9"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "hz:green": 122,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "65.2"
+   },
+   "hz:order": 6,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 220,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 20m以上"
+   },
+   "schema:color": "#dc7adc"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 144,
+   "hz:green": 0,
+   "hz:red": 141,
+   "hz:transparency": 80
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009",
+   "@type": "hz:SimulationModel",
+   "dcterms:source": {
+    "@id": "https://doi.org/10.1109/TVCG.2009.113"
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Machado et al. (2009) simulation, severity 1.0"
+    },
+    {
+     "@language": "ja",
+     "@value": "Machadoら (2009) の色覚シミュレーション"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6",
+   "@type": "hz:LegendColor",
+   "hz:blue": 145,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6"
+   },
+   "hz:green": 145,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "71.9"
+   },
+   "hz:order": 6,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 5〜10m"
+   },
+   "schema:color": "#ff9191"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "5.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "3.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6"
+   },
+   "hz:order": 5,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:exactMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "3 m to under 5 m"
+    },
+    {
+     "@language": "ja",
+     "@value": "3〜5m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/3",
+   "@type": "hz:LegendColor",
+   "hz:blue": 76,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "11.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "hz:green": 178,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "78.1"
+   },
+   "hz:order": 3,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 254,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 3〜5m"
+   },
+   "schema:color": "#feb24c"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2",
+   "@type": [
+    "hz:TileLayer",
+    "dcat:Dataset"
+   ],
+   "dcat:landingPage": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:publisher": {
+    "@language": "ja",
+    "@value": "国土交通省・国土地理院 ハザードマップポータルサイト"
+   },
+   "dcterms:source": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:subject": {
+    "@id": "ndlsh:001348030"
+   },
+   "dcterms:title": [
+    {
+     "@language": "en",
+     "@value": "Flood inundation (maximum assumed scale), Kasaneru Hazard Map tiles"
+    },
+    {
+     "@language": "ja",
+     "@value": "洪水浸水想定区域（想定最大規模） 重ねるハザードマップ"
+    }
+   ],
+   "hz:legendPalette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:maxZoom": 17,
+   "hz:minZoom": 2,
+   "hz:tileUrlTemplate": "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png",
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "2026-12-28に東京都江東区付近と愛媛県大洲市付近の2枚のタイルで、3〜5mと10〜20mの色が標準配色と一致することを確認。"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all",
+   "@type": [
+    "dcat:Dataset",
+    "void:Dataset"
+   ],
+   "dcat:distribution": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl"
+    }
+   ],
+   "dcat:landingPage": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/"
+   },
+   "dcterms:creator": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator"
+   },
+   "dcterms:description": {
+    "@language": "ja",
+    "@value": "洪水ハザードマップの凡例（浸水深の区分と色）と、色覚特性ごとの見分けやすさの計算結果をつないだデータです。"
+   },
+   "dcterms:hasPart": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/color-difference"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/basemap"
+    }
+   ],
+   "dcterms:issued": {
+    "@type": "xsd:date",
+    "@value": "2026-12-28"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "dcterms:source": [
+    {
+     "@id": "https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf"
+    },
+    {
+     "@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+    },
+    {
+     "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+    },
+    {
+     "@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+    },
+    {
+     "@id": "https://github.com/yamaguchiteppei/Hazardmap_color_accessibility"
+    }
+   ],
+   "dcterms:subject": [
+    {
+     "@id": "ndlsh:00571545"
+    },
+    {
+     "@id": "ndlsh:00562820"
+    },
+    {
+     "@id": "ndlsh:00570954"
+    },
+    {
+     "@id": "ndlsh:001348030"
+    }
+   ],
+   "dcterms:title": [
+    {
+     "@language": "en",
+     "@value": "Flood Depth Legend LOD"
+    },
+    {
+     "@language": "ja",
+     "@value": "浸水深凡例LOD"
+    }
+   ],
+   "owl:versionInfo": "1.0.0",
+   "void:exampleResource": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2"
+    }
+   ],
+   "void:triples": 26285,
+   "void:uriSpace": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/",
+   "void:vocabulary": [
+    {
+     "@id": "qb:"
+    },
+    {
+     "@id": "dcterms:"
+    },
+    {
+     "@id": "prov:"
+    },
+    {
+     "@id": "dcat:"
+    },
+    {
+     "@id": "skos:"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/5",
+   "@type": "hz:LegendColor",
+   "hz:blue": 32,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "5.4"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "hz:green": 59,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "53.8"
+   },
+   "hz:order": 5,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 240,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 10〜20m"
+   },
+   "schema:color": "#f03b20"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5",
+   "@type": "hz:LegendColor",
+   "hz:blue": 183,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "12.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+   },
+   "hz:green": 183,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "81.0"
+   },
+   "hz:order": 5,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 3〜5m"
+   },
+   "schema:color": "#ffb7b7"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 3,
+   "hz:green": 0,
+   "hz:red": 211,
+   "hz:transparency": 168
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l1",
+   "@type": [
+    "dcat:Dataset",
+    "hz:TileLayer"
+   ],
+   "dcat:landingPage": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:publisher": {
+    "@language": "ja",
+    "@value": "国土交通省・国土地理院 ハザードマップポータルサイト"
+   },
+   "dcterms:source": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:subject": {
+    "@id": "ndlsh:001348030"
+   },
+   "dcterms:title": [
+    {
+     "@language": "en",
+     "@value": "Flood inundation (design scale), Kasaneru Hazard Map tiles"
+    },
+    {
+     "@language": "ja",
+     "@value": "洪水浸水想定区域（計画規模） 重ねるハザードマップ"
+    }
+   ],
+   "hz:legendPalette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:maxZoom": 17,
+   "hz:minZoom": 2,
+   "hz:tileUrlTemplate": "https://disaportaldata.gsi.go.jp/raster/01_flood_l1_shinsuishin_newlegend_data/{z}/{x}/{y}.png"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:ksjDepthRankCode": "2",
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "3.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.5"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "hz:order": 2,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "2"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "0.5〜3m"
+    },
+    {
+     "@language": "en",
+     "@value": "0.5 m to under 3 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/6#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 187,
+   "hz:green": 0,
+   "hz:red": 187,
+   "hz:transparency": 122
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5",
+   "@type": "hz:LegendColor",
+   "hz:blue": 166,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "6.1"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "hz:green": 98,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "57.5"
+   },
+   "hz:order": 5,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 212,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 10〜20m"
+   },
+   "schema:color": "#d462a6"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4",
+   "@type": "hz:LegendColor",
+   "hz:blue": 141,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.4"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "hz:green": 141,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "71.0"
+   },
+   "hz:order": 4,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 5〜10m"
+   },
+   "schema:color": "#ff8d8d"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:ksjDepthRankCode": "1",
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.5"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "hz:order": 1,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "1"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "under 0.5 m"
+    },
+    {
+     "@language": "ja",
+     "@value": "0.5m未満"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/ksj-a31a",
+   "@type": "dcat:Dataset",
+   "dcterms:conformsTo": {
+    "@id": "https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf"
+   },
+   "dcterms:publisher": {
+    "@language": "ja",
+    "@value": "国土交通省"
+   },
+   "dcterms:subject": {
+    "@id": "ndlsh:00566917"
+   },
+   "dcterms:title": {
+    "@language": "ja",
+    "@value": "国土数値情報 洪水浸水想定区域（河川単位）"
+   },
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "浸水ランクコード1〜6が、depth/rank1〜rank6に対応します。"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 235,
+   "hz:red": 244,
+   "hz:transparency": 164
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 0,
+   "hz:red": 255,
+   "hz:transparency": 141
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2",
+   "@type": "hz:LegendColor",
+   "hz:blue": 197,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "16.2"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "hz:green": 219,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "89.8"
+   },
+   "hz:order": 2,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 0.5〜3m"
+   },
+   "schema:color": "#ffdbc5"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/2#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 45,
+   "hz:green": 125,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5",
+   "@type": "hz:LegendColor",
+   "hz:blue": 196,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "8.6"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "hz:green": 151,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "67.9"
+   },
+   "hz:order": 5,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 196,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 10〜20m"
+   },
+   "schema:color": "#c497c4"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 8,
+   "hz:green": 226,
+   "hz:red": 232,
+   "hz:transparency": 166
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3",
+   "@type": "hz:LegendColor",
+   "hz:blue": 192,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "11.8"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "hz:green": 177,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "78.5"
+   },
+   "hz:order": 3,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 242,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 3〜5m"
+   },
+   "schema:color": "#f2b1c0"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1",
+   "@type": "hz:LegendColor",
+   "hz:blue": 169,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "18.6"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "hz:green": 245,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "95.1"
+   },
+   "hz:order": 1,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/1#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 247,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 0.5m未満"
+   },
+   "schema:color": "#f7f5a9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5",
+   "@type": "hz:LegendColor",
+   "hz:blue": 201,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.0"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "hz:green": 133,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "69.4"
+   },
+   "hz:order": 5,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 242,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 10〜20m"
+   },
+   "schema:color": "#f285c9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 142,
+   "hz:green": 0,
+   "hz:red": 228,
+   "hz:transparency": 135
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 255,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 60,
+   "hz:green": 134,
+   "hz:red": 255,
+   "hz:transparency": 179
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "3.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "1.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+   },
+   "hz:order": 4,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:broadMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "1〜3m"
+    },
+    {
+     "@language": "en",
+     "@value": "1 m to under 3 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:ksjDepthRankCode": "3",
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "5.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "3.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "hz:order": 3,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "3"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "3 m to under 5 m"
+    },
+    {
+     "@language": "ja",
+     "@value": "3〜5m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/0_5m",
+   "@type": "hz:DepthThreshold",
+   "dcterms:source": {
+    "@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+   },
+   "hz:deeperClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+    }
+   ],
+   "hz:depth": {
+    "@type": "xsd:decimal",
+    "@value": "0.5"
+   },
+   "hz:shallowerClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2"
+    }
+   ],
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "rdfs:comment": [
+    {
+     "@language": "ja",
+     "@value": "1階の床の高さに相当"
+    },
+    {
+     "@language": "en",
+     "@value": "About the height of the ground floor"
+    }
+   ],
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "浸水深 0.5m の境目"
+    },
+    {
+     "@language": "en",
+     "@value": "0.5 m depth threshold"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4",
+   "@type": "hz:LegendColor",
+   "hz:blue": 192,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "15.8"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4"
+   },
+   "hz:green": 216,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "89.0"
+   },
+   "hz:order": 4,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 1〜3m"
+   },
+   "schema:color": "#ffd8c0"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 187,
+   "hz:green": 0,
+   "hz:red": 187,
+   "hz:transparency": 122
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation",
+   "@type": "prov:Activity",
+   "prov:used": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "prov:wasAssociatedWith": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator"
+   },
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "研究の設計、コード、文章の作成に生成AI (Claude) を使用。"
+   },
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "標準配色に近いまま見分けやすい配色の探索"
+    },
+    {
+     "@language": "en",
+     "@value": "Search for more distinguishable palettes close to the standard"
+    }
+   ],
+   "rdfs:seeAlso": {
+    "@id": "https://github.com/yamaguchiteppei/Hazardmap_color_accessibility"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 169,
+   "hz:red": 236,
+   "hz:transparency": 166
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8",
+   "@type": "skos:ConceptScheme",
+   "dcterms:source": {
+    "@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+   },
+   "dcterms:subject": [
+    {
+     "@id": "ndlsh:00571545"
+    },
+    {
+     "@id": "ndlsh:001348030"
+    }
+   ],
+   "skos:hasTopConcept": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2"
+    }
+   ],
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "浸水深の区分（詳細8段階）"
+    },
+    {
+     "@language": "en",
+     "@value": "Flood depth classes (detailed, 8 levels)"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7",
+   "@type": "hz:LegendColor",
+   "hz:blue": 201,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "9.0"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7"
+   },
+   "hz:green": 133,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "69.4"
+   },
+   "hz:order": 7,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 242,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 10〜20m"
+   },
+   "schema:color": "#f285c9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6",
+   "@type": "hz:LegendColor",
+   "hz:blue": 219,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "6.8"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "hz:green": 107,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "60.8"
+   },
+   "hz:order": 6,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+   },
+   "hz:red": 208,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色A（カラー表示向け） 20m以上"
+   },
+   "schema:color": "#d06bdb"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/5#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 142,
+   "hz:green": 0,
+   "hz:red": 228,
+   "hz:transparency": 135
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b",
+   "@type": "hz:Palette",
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "hz:colors": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors"
+   },
+   "hz:meanShiftFromStandard": {
+    "@type": "xsd:decimal",
+    "@value": "6.0"
+   },
+   "hz:status": {
+    "@id": "hz:ResearchProposal"
+   },
+   "prov:wasDerivedFrom": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "prov:wasGeneratedBy": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation"
+   },
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Proposed palette B (also considers grayscale)"
+    },
+    {
+     "@language": "ja",
+     "@value": "提案配色B（白黒コピーも考慮）"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 110,
+   "hz:green": 0,
+   "hz:red": 185,
+   "hz:transparency": 98
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "10.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "5.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7"
+   },
+   "hz:order": 6,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:exactMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "5 m to under 10 m"
+    },
+    {
+     "@language": "ja",
+     "@value": "5〜10m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999",
+   "@type": "hz:SimulationModel",
+   "dcterms:bibliographicCitation": {
+    "@language": "en",
+    "@value": "Viénot, F., Brettel, H. & Mollon, J. D. (1999). Digital video colourmaps for checking the legibility of displays by dichromats. Color Research & Application, 24(4), 243-252."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Viénot et al. (1999) simulation"
+    },
+    {
+     "@language": "ja",
+     "@value": "Viénotら (1999) の色覚シミュレーション"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3",
+   "@type": "hz:LegendColor",
+   "hz:blue": 183,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "12.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+   },
+   "hz:green": 183,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "81.0"
+   },
+   "hz:order": 3,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（6段階） 3〜5m"
+   },
+   "schema:color": "#ffb7b7"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4",
+   "@type": [
+    "skos:Concept",
+    "hz:DepthClass"
+   ],
+   "hz:ksjDepthRankCode": "4",
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "10.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "5.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "hz:order": 4,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "skos:notation": {
+    "@type": "hz:KsjDepthRankCode",
+    "@value": "4"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "5〜10m"
+    },
+    {
+     "@language": "en",
+     "@value": "5 m to under 10 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 49,
+   "hz:green": 0,
+   "hz:red": 212,
+   "hz:transparency": 177
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.ttl"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6#colors",
+   "rdf:first": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1"
+   },
+   "rdf:rest": {
+    "@list": [
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/2"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/3"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/4"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/5"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/6"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia",
+   "@type": [
+    "hz:ViewingCondition",
+    "skos:Concept"
+   ],
+   "dcterms:subject": {
+    "@id": "ndlsh:00570954"
+   },
+   "hz:linearRgbMatrix": "0.152286 1.052583 -0.204868 0.114503 0.786281 0.099216 -0.003882 -0.048116 1.051998",
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "1型色覚（2色覚）"
+    },
+    {
+     "@language": "en",
+     "@value": "Protanopia"
+    }
+   ],
+   "skos:relatedMatch": [
+    {
+     "@id": "obo:HP_0011522"
+    },
+    {
+     "@id": "obo:MONDO_0010565"
+    },
+    {
+     "@id": "obo:DOID_13910"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3",
+   "@type": "hz:LegendColor",
+   "hz:blue": 166,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "16.3"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3"
+   },
+   "hz:green": 225,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "90.1"
+   },
+   "hz:order": 3,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 248,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 0.5〜1m"
+   },
+   "schema:color": "#f8e1a6"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 8,
+   "hz:green": 226,
+   "hz:red": 232,
+   "hz:transparency": 166
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/4#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 0,
+   "hz:red": 255,
+   "hz:transparency": 145
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.5"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.3"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3"
+   },
+   "hz:order": 2,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:broadMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "en",
+     "@value": "0.3 m to under 0.5 m"
+    },
+    {
+     "@language": "ja",
+     "@value": "0.3〜0.5m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 193,
+   "hz:green": 0,
+   "hz:red": 174,
+   "hz:transparency": 107
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2",
+   "@type": "hz:LegendColor",
+   "hz:blue": 169,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "18.6"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2"
+   },
+   "hz:green": 245,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "95.1"
+   },
+   "hz:order": 2,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+   },
+   "hz:red": 247,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "国の標準配色（詳細8段階） 0.3〜0.5m"
+   },
+   "schema:color": "#f7f5a9"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/tsunami",
+   "@type": [
+    "dcat:Dataset",
+    "hz:TileLayer"
+   ],
+   "dcat:landingPage": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:publisher": {
+    "@language": "ja",
+    "@value": "国土交通省・国土地理院 ハザードマップポータルサイト"
+   },
+   "dcterms:source": {
+    "@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+   },
+   "dcterms:subject": {
+    "@id": "ndlsh:001348030"
+   },
+   "dcterms:title": [
+    {
+     "@language": "en",
+     "@value": "Tsunami inundation, Kasaneru Hazard Map tiles"
+    },
+    {
+     "@language": "ja",
+     "@value": "津波浸水想定 重ねるハザードマップ"
+    }
+   ],
+   "hz:legendPalette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "hz:maxZoom": 17,
+   "hz:minZoom": 2,
+   "hz:tileUrlTemplate": "https://disaportaldata.gsi.go.jp/raster/04_tsunami_newlegend_data/{z}/{x}/{y}.png",
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "津波では、浸水深に代えて基準水位が使われることがあります。"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1",
+   "@type": "hz:LegendColor",
+   "hz:blue": 178,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "20.2"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "hz:green": 255,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "98.4"
+   },
+   "hz:order": 1,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 0.5m未満"
+   },
+   "schema:color": "#ffffb2"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "20.0"
+   },
+   "hz:order": 8,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:exactMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "20m以上"
+    },
+    {
+     "@language": "en",
+     "@value": "20 m or more"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1",
+   "@type": "hz:LegendColor",
+   "hz:blue": 178,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "20.2"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "hz:green": 255,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "98.4"
+   },
+   "hz:order": 1,
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+   },
+   "hz:red": 255,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "ColorBrewer YlOrRd（比較用） 0.5m未満"
+   },
+   "schema:color": "#ffffb2"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6",
+   "@type": "hz:LegendColor",
+   "hz:blue": 179,
+   "hz:contrastWithBlack": {
+    "@type": "xsd:decimal",
+    "@value": "4.7"
+   },
+   "hz:depthClass": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6"
+   },
+   "hz:green": 80,
+   "hz:lightness": {
+    "@type": "xsd:decimal",
+    "@value": "49.9"
+   },
+   "hz:order": 6,
+   "hz:overlay": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay"
+   },
+   "hz:palette": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+   },
+   "hz:red": 177,
+   "rdfs:label": {
+    "@language": "ja",
+    "@value": "提案配色B（白黒コピーも考慮） 20m以上"
+   },
+   "schema:color": "#b150b3"
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a",
+   "@type": "hz:Palette",
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+   },
+   "hz:colors": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors"
+   },
+   "hz:meanShiftFromStandard": {
+    "@type": "xsd:decimal",
+    "@value": "3.99"
+   },
+   "hz:status": {
+    "@id": "hz:ResearchProposal"
+   },
+   "prov:wasDerivedFrom": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+   },
+   "prov:wasGeneratedBy": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation"
+   },
+   "rdfs:comment": {
+    "@language": "ja",
+    "@value": "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Proposed palette A (for colour display)"
+    },
+    {
+     "@language": "ja",
+     "@value": "提案配色A（カラー表示向け）"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.3"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "0.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2"
+   },
+   "hz:order": 1,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:broadMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "0.3m未満"
+    },
+    {
+     "@language": "en",
+     "@value": "under 0.3 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7",
+   "@type": [
+    "hz:DepthClass",
+    "skos:Concept"
+   ],
+   "hz:maxDepthExclusive": {
+    "@type": "xsd:decimal",
+    "@value": "20.0"
+   },
+   "hz:minDepthInclusive": {
+    "@type": "xsd:decimal",
+    "@value": "10.0"
+   },
+   "hz:nextDeeper": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8"
+   },
+   "hz:order": 7,
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "skos:exactMatch": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5"
+   },
+   "skos:inScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "skos:prefLabel": [
+    {
+     "@language": "ja",
+     "@value": "10〜20m"
+    },
+    {
+     "@language": "en",
+     "@value": "10 m to under 20 m"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors",
+   "rdf:first": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1"
+   },
+   "rdf:rest": {
+    "@list": [
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7"
+     },
+     {
+      "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8",
+   "@type": "hz:Palette",
+   "dcterms:source": {
+    "@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+   },
+   "hz:classScheme": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+   },
+   "hz:colors": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors"
+   },
+   "hz:status": {
+    "@id": "hz:OfficialGuideline"
+   },
+   "rdfs:label": [
+    {
+     "@language": "ja",
+     "@value": "国の標準配色（詳細8段階）"
+    },
+    {
+     "@language": "en",
+     "@value": "MLIT standard palette (detailed, 8 levels)"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/3m",
+   "@type": "hz:DepthThreshold",
+   "dcterms:source": {
+    "@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+   },
+   "hz:deeperClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+    }
+   ],
+   "hz:depth": {
+    "@type": "xsd:decimal",
+    "@value": "3.0"
+   },
+   "hz:shallowerClass": [
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+    },
+    {
+     "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4"
+    }
+   ],
+   "qudt:hasUnit": {
+    "@id": "unit:M"
+   },
+   "rdfs:comment": [
+    {
+     "@language": "en",
+     "@value": "About the underside of the second floor"
+    },
+    {
+     "@language": "ja",
+     "@value": "2階の床下に相当"
+    }
+   ],
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "3 m depth threshold"
+    },
+    {
+     "@language": "ja",
+     "@value": "浸水深 3m の境目"
+    }
+   ]
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4#overlay",
+   "@type": "hz:OverlayColor",
+   "hz:blue": 0,
+   "hz:green": 0,
+   "hz:red": 221,
+   "hz:transparency": 129
+  },
+  {
+   "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld",
+   "@type": "dcat:Distribution",
+   "dcat:downloadURL": {
+    "@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.jsonld"
+   },
+   "dcat:mediaType": {
+    "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+   },
+   "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  }
+ ]
+}

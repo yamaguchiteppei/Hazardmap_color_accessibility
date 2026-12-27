@@ -1,0 +1,9 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale> a skos:Concept,
+        hz:ViewingCondition ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Grayscale print"@en,
+        "白黒印刷"@ja .
+

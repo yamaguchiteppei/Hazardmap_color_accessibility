@@ -1,0 +1,7 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance> a hz:SimulationModel ;
+    rdfs:label "Luminance-preserving grayscale conversion"@en,
+        "輝度を保つ白黒化（白黒コピーの理想化）"@ja .
+

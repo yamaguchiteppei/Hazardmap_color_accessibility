@@ -1,0 +1,19 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> a skos:ConceptScheme ;
+    dcterms:source <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    dcterms:subject ndlsh:001348030,
+        ndlsh:00571545 ;
+    skos:hasTopConcept <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail7>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail8> ;
+    skos:prefLabel "Flood depth classes (detailed, 8 levels)"@en,
+        "浸水深の区分（詳細8段階）"@ja .
+

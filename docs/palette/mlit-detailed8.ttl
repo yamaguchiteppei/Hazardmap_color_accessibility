@@ -1,0 +1,16 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8> a hz:Palette ;
+    rdfs:label "MLIT standard palette (detailed, 8 levels)"@en,
+        "国の標準配色（詳細8段階）"@ja ;
+    dcterms:source <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors> ;
+    hz:status hz:OfficialGuideline .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8> ) .
+

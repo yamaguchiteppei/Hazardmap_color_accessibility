@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009> a hz:SimulationModel ;
+    rdfs:label "Machado et al. (2009) simulation, severity 1.0"@en,
+        "Machadoら (2009) の色覚シミュレーション"@ja ;
+    dcterms:source <https://doi.org/10.1109/TVCG.2009.113> .
+

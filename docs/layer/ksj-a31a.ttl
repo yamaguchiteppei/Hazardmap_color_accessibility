@@ -1,0 +1,14 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/ksj-a31a> a dcat:Dataset ;
+    dcterms:conformsTo <https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf> ;
+    dcterms:publisher "国土交通省"@ja ;
+    dcterms:subject ndlsh:00566917 ;
+    dcterms:title "国土数値情報 洪水浸水想定区域（河川単位）"@ja ;
+    rdfs:comment "浸水ランクコード1〜6が、depth/rank1〜rank6に対応します。"@ja ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> .
+

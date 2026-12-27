@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/0_5m> a hz:DepthThreshold ;
+    rdfs:label "0.5 m depth threshold"@en,
+        "浸水深 0.5m の境目"@ja ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf> ;
+    qudt:hasUnit unit:M ;
+    rdfs:comment "About the height of the ground floor"@en,
+        "1階の床の高さに相当"@ja ;
+    hz:deeperClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> ;
+    hz:depth 0.5 ;
+    hz:shallowerClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1> .
+

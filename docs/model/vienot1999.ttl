@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999> a hz:SimulationModel ;
+    rdfs:label "Viénot et al. (1999) simulation"@en,
+        "Viénotら (1999) の色覚シミュレーション"@ja ;
+    dcterms:bibliographicCitation "Viénot, F., Brettel, H. & Mollon, J. D. (1999). Digital video colourmaps for checking the legibility of displays by dichromats. Color Research & Application, 24(4), 243-252."@en .
+

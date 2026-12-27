@@ -1,0 +1,47 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation",
+"@type": "prov:Activity",
+"prov:used": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"prov:wasAssociatedWith": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator"
+},
+"rdfs:comment": {
+"@language": "ja",
+"@value": "研究の設計、コード、文章の作成に生成AI (Claude) を使用。"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Search for more distinguishable palettes close to the standard"
+},
+{
+"@language": "ja",
+"@value": "標準配色に近いまま見分けやすい配色の探索"
+}
+],
+"rdfs:seeAlso": {
+"@id": "https://github.com/yamaguchiteppei/Hazardmap_color_accessibility"
+}
+}

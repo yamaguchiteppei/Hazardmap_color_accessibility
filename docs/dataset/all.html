@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浸水深凡例LOD｜浸水深凡例LOD</title><link rel="stylesheet" href="/Hazardmap_color_accessibility/style.css"><link rel="icon" href="/Hazardmap_color_accessibility/icon.svg"><link rel="canonical" href="https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all"><link rel="alternate" type="text/turtle" href="/Hazardmap_color_accessibility/dataset/all.ttl"><link rel="alternate" type="application/ld+json" href="/Hazardmap_color_accessibility/dataset/all.jsonld"><script type="application/ld+json">{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all",
+"@type": [
+"dcat:Dataset",
+"void:Dataset"
+],
+"dcat:distribution": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld"
+}
+],
+"dcat:landingPage": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/"
+},
+"dcterms:creator": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator"
+},
+"dcterms:description": {
+"@language": "ja",
+"@value": "洪水ハザードマップの凡例（浸水深の区分と色）と、色覚特性ごとの見分けやすさの計算結果をつないだデータです。"
+},
+"dcterms:hasPart": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/color-difference"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/basemap"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/legend-reading"
+}
+],
+"dcterms:issued": {
+"@type": "xsd:date",
+"@value": "2026-12-28"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+},
+"dcterms:source": [
+{
+"@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+},
+{
+"@id": "https://github.com/yamaguchiteppei/Hazardmap_color_accessibility"
+},
+{
+"@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+},
+{
+"@id": "https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf"
+},
+{
+"@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+}
+],
+"dcterms:subject": [
+{
+"@id": "ndlsh:00562820"
+},
+{
+"@id": "ndlsh:00570954"
+},
+{
+"@id": "ndlsh:00571545"
+},
+{
+"@id": "ndlsh:001348030"
+}
+],
+"dcterms:title": [
+{
+"@language": "ja",
+"@value": "浸水深凡例LOD"
+},
+{
+"@language": "en",
+"@value": "Flood Depth Legend LOD"
+}
+],
+"owl:versionInfo": "1.0.0",
+"void:exampleResource": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6/3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+}
+],
+"void:triples": 26285,
+"void:uriSpace": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/",
+"void:vocabulary": [
+{
+"@id": "dcat:"
+},
+{
+"@id": "prov:"
+},
+{
+"@id": "dcterms:"
+},
+{
+"@id": "skos:"
+},
+{
+"@id": "qb:"
+}
+]
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/vocabulary.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/basemap.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/color-difference.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/all.ttl"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/text/turtle"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld",
+"@type": "dcat:Distribution",
+"dcat:downloadURL": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/data/legend-reading.jsonld"
+},
+"dcat:mediaType": {
+"@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+}
+}
+]
+}</script></head>
+<body class=""><header class="mini"><a href="/Hazardmap_color_accessibility/">浸水深凡例LOD</a></header><main><h1>浸水深凡例LOD</h1><p class="uri">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all</p><table class=props><tr><th scope="row">名前<code>dcterms:title</code></th><td><ul><li>浸水深凡例LOD</li><li>Flood Depth Legend LOD <small>英語</small></li></ul></td></tr><tr><th scope="row">種類<code>rdf:type</code></th><td><ul><li><a href="http://rdfs.org/ns/void#Dataset">void:Dataset</a></li><li><a href="http://www.w3.org/ns/dcat#Dataset">dcat:Dataset</a></li></ul></td></tr><tr><th scope="row">URIの例<code>void:exampleResource</code></th><td><ul><li><a href="/Hazardmap_color_accessibility/depth/rank3">3〜5m</a></li><li><a href="/Hazardmap_color_accessibility/layer/flood-l2">洪水浸水想定区域（想定最大規模） 重ねるハザードマップ</a></li><li><i class="sw" style="background:#ffb7b7"></i><a href="/Hazardmap_color_accessibility/palette/mlit-standard6/3">国の標準配色（6段階） 3〜5m</a></li><li><a href="/Hazardmap_color_accessibility/vision/deuteranopia">2型色覚（2色覚）</a></li></ul></td></tr><tr><th scope="row">URIの共通部分<code>void:uriSpace</code></th><td><ul><li>https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/</li></ul></td></tr><tr><th scope="row">ダウンロード<code>dcat:distribution</code></th><td><ul><li><a href="/Hazardmap_color_accessibility/dataset/all#all.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#all.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#all.ttl</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#basemap.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#basemap.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#basemap.ttl</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#color-difference.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#color-difference.ttl</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend-reading.ttl</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#legend.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#legend.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#legend.ttl</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.jsonld</a></li><li><a href="/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/all#vocabulary.ttl</a></li></ul></td></tr><tr><th scope="row">トリプル数<code>void:triples</code></th><td><ul><li>26285</li></ul></td></tr><tr><th scope="row">ライセンス<code>dcterms:license</code></th><td><ul><li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li></ul></td></tr><tr><th scope="row">主題（国立国会図書館件名標目）<code>dcterms:subject</code></th><td><ul><li><a href="http://id.ndl.go.jp/auth/ndlsh/001348030">ハザードマップ</a></li><li><a href="http://id.ndl.go.jp/auth/ndlsh/00562820">配色</a></li><li><a href="http://id.ndl.go.jp/auth/ndlsh/00570954">色覚異常</a></li><li><a href="http://id.ndl.go.jp/auth/ndlsh/00571545">水害</a></li></ul></td></tr><tr><th scope="row">作成者<code>dcterms:creator</code></th><td><ul><li><a href="/Hazardmap_color_accessibility/about#creator">山口 哲平</a></li></ul></td></tr><tr><th scope="row">使っている語彙<code>void:vocabulary</code></th><td><ul><li><a href="http://purl.org/dc/terms/">http://purl.org/dc/terms/</a></li><li><a href="http://purl.org/linked-data/cube#">http://purl.org/linked-data/cube#</a></li><li><a href="http://www.w3.org/2004/02/skos/core#">http://www.w3.org/2004/02/skos/core#</a></li><li><a href="http://www.w3.org/ns/dcat#">http://www.w3.org/ns/dcat#</a></li><li><a href="http://www.w3.org/ns/prov#">http://www.w3.org/ns/prov#</a></li></ul></td></tr><tr><th scope="row">公開日<code>dcterms:issued</code></th><td><ul><li>2026-12-28</li></ul></td></tr><tr><th scope="row">出典<code>dcterms:source</code></th><td><ul><li><a href="https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html">https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html</a></li><li><a href="https://github.com/yamaguchiteppei/Hazardmap_color_accessibility">https://github.com/yamaguchiteppei/Hazardmap_color_accessibility</a></li><li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf">https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf</a></li><li><a href="https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf">https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf</a></li><li><a href="https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf">https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf</a></li></ul></td></tr><tr><th scope="row">含まれるデータ<code>dcterms:hasPart</code></th><td><ul><li><a href="/Hazardmap_color_accessibility/dataset/basemap">下地の濃さによる読み取りのずれ</a></li><li><a href="/Hazardmap_color_accessibility/dataset/color-difference">浸水深区分どうしの色差</a></li><li><a href="/Hazardmap_color_accessibility/dataset/least-distinguishable">最も見分けにくい2区分</a></li><li><a href="/Hazardmap_color_accessibility/dataset/legend-reading">凡例との照合の計算結果</a></li></ul></td></tr><tr><th scope="row">版<code>owl:versionInfo</code></th><td><ul><li>1.0.0</li></ul></td></tr><tr><th scope="row">説明<code>dcterms:description</code></th><td><ul><li>洪水ハザードマップの凡例（浸水深の区分と色）と、色覚特性ごとの見分けやすさの計算結果をつないだデータです。</li></ul></td></tr><tr><th scope="row">配布ページ<code>dcat:landingPage</code></th><td><ul><li><a href="/Hazardmap_color_accessibility/">https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/</a></li></ul></td></tr></table><p class="files">このページのデータ：<a href="/Hazardmap_color_accessibility/dataset/all.ttl">Turtle</a>、<a href="/Hazardmap_color_accessibility/dataset/all.jsonld">JSON-LD</a></p></main>
+<footer><p>山口 哲平（愛媛大学）が個人で作成した研究データです。公的機関のデータではありません。避難の判断には、お住まいの自治体の公式ハザードマップを使ってください。</p>
+<p>ライセンスは<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>です。<a href="https://github.com/yamaguchiteppei/Hazardmap_color_accessibility">ソースコード</a></p></footer></body></html>

@@ -1,0 +1,62 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3",
+"@type": "hz:LegendColor",
+"hz:blue": 192,
+"hz:contrastWithBlack": {
+"@type": "xsd:decimal",
+"@value": "11.8"
+},
+"hz:depthClass": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+},
+"hz:green": 177,
+"hz:lightness": {
+"@type": "xsd:decimal",
+"@value": "78.5"
+},
+"hz:order": 3,
+"hz:overlay": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:red": 242,
+"rdfs:label": {
+"@language": "ja",
+"@value": "提案配色A（カラー表示向け） 3〜5m"
+},
+"schema:color": "#f2b1c0"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3#overlay",
+"@type": "hz:OverlayColor",
+"hz:blue": 49,
+"hz:green": 0,
+"hz:red": 212,
+"hz:transparency": 177
+}
+]
+}

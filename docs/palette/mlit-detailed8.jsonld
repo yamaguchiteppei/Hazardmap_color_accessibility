@@ -1,0 +1,81 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors",
+"rdf:first": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/1"
+},
+"rdf:rest": {
+"@list": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/4"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/5"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/6"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/7"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8/8"
+}
+]
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8",
+"@type": "hz:Palette",
+"dcterms:source": {
+"@id": "https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf"
+},
+"hz:classScheme": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detailed8"
+},
+"hz:colors": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8#colors"
+},
+"hz:status": {
+"@id": "hz:OfficialGuideline"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "MLIT standard palette (detailed, 8 levels)"
+},
+{
+"@language": "ja",
+"@value": "国の標準配色（詳細8段階）"
+}
+]
+}
+]
+}

@@ -1,0 +1,20 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2> a skos:Concept,
+        hz:DepthClass ;
+    qudt:hasUnit unit:M ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    skos:notation "2"^^hz:KsjDepthRankCode ;
+    skos:prefLabel "0.5 m to under 3 m"@en,
+        "0.5〜3m"@ja ;
+    skos:topConceptOf <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:ksjDepthRankCode "2" ;
+    hz:maxDepthExclusive 3.0 ;
+    hz:minDepthInclusive 0.5 ;
+    hz:nextDeeper <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3> ;
+    hz:order 2 .
+

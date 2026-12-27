@@ -1,0 +1,20 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a> a hz:Palette ;
+    rdfs:label "Proposed palette A (for colour display)"@en,
+        "提案配色A（カラー表示向け）"@ja ;
+    rdfs:comment "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"@ja ;
+    prov:wasDerivedFrom <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6> ;
+    prov:wasGeneratedBy <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation> ;
+    hz:classScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> ;
+    hz:colors <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors> ;
+    hz:meanShiftFromStandard 3.99 ;
+    hz:status hz:ResearchProposal .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a#colors> rdf:first <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/1> ;
+    rdf:rest ( <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/2> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/3> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/4> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/5> <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a/6> ) .
+

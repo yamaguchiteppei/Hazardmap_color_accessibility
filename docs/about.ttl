@@ -1,0 +1,7 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/about#creator> a foaf:Person ;
+    foaf:homepage <https://yamaguchiteppei.github.io/homepage/> ;
+    foaf:name "Teppei Yamaguchi"@en,
+        "山口 哲平"@ja .
+

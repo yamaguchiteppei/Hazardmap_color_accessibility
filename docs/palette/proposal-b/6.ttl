@@ -1,0 +1,24 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6> a hz:LegendColor ;
+    rdfs:label "提案配色B（白黒コピーも考慮） 20m以上"@ja ;
+    schema:color "#b150b3" ;
+    hz:blue 179 ;
+    hz:contrastWithBlack 4.7 ;
+    hz:depthClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    hz:green 80 ;
+    hz:lightness 49.9 ;
+    hz:order 6 ;
+    hz:overlay <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay> ;
+    hz:palette <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b> ;
+    hz:red 177 .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6#overlay> a hz:OverlayColor ;
+    hz:blue 144 ;
+    hz:green 0 ;
+    hz:red 141 ;
+    hz:transparency 80 .
+

@@ -1,0 +1,48 @@
+<main>
+<h1>浸水深凡例LOD</h1>
+<p class="lead">洪水ハザードマップの「色と深さの対応」を、誰でも使えるデータにしました。国の浸水ランクコード、標準配色、色覚特性ごとの見分けやすさが、ひとつながりになっています。</p>
+<div class="controls">
+<fieldset id="vision"><legend>見え方</legend></fieldset>
+<fieldset id="right"><legend>右の配色</legend></fieldset>
+<fieldset id="place"><legend>場所</legend></fieldset>
+</div>
+<div class="stage">
+<div class="side"><h3>国の標準配色</h3><div class="map" id="mapL" role="img" aria-label="標準配色の洪水浸水想定区域図"></div></div>
+<div class="gauge"><h3>浸水深</h3><svg id="gauge" viewBox="0 0 176 470" role="img" aria-label="浸水深の区分と、左右それぞれの配色"></svg></div>
+<div class="side"><h3 id="rightName"></h3><div class="map" id="mapR" role="img" aria-label="提案配色の洪水浸水想定区域図"></div></div>
+</div>
+<div class="stage-foot"><div class="zoom"><button type="button" id="in" aria-label="拡大">＋</button><button type="button" id="outz" aria-label="縮小">−</button></div>
+<p>浸水想定：<a href="https://disaportal.gsi.go.jp/">ハザードマップポータルサイト</a>（想定最大規模）を加工。背景：<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院 淡色地図</a></p></div>
+<div class="finding" id="finding" aria-live="polite"></div>
+<p class="note">数字は色差（CIEDE2000）で、大きいほど見分けやすくなります。色覚シミュレーションによる計算値で、当事者による評価はまだ行っていません。提案配色は検討用の候補であり、公的な基準ではありません。</p>
+
+<h2>浸水深の区分と色</h2>
+<p>区分にも色にも固有のURLがあります。色を選ぶと、RGB値や半透明で重ねるときの値を確認できます。</p>
+<table class="classes"><thead><tr><th scope="col">浸水深</th><th scope="col" class="num">国のコード</th><th scope="col">国の標準</th><th scope="col">提案A（カラー向け）</th><th scope="col">提案B（白黒も考慮）</th></tr></thead><tbody>{{ROWS}}</tbody></table>
+
+<h2>つながっているデータ</h2>
+<ul class="links">
+<li><span>国土数値情報</span><div>洪水浸水想定区域の<a href="{{P}}layer/ksj-a31a">浸水ランクコード</a>（1〜6）から、深さの範囲と色を引けます。</div></li>
+<li><span>重ねるハザードマップ</span><div><a href="{{P}}layer/flood-l2">洪水</a>、<a href="{{P}}layer/storm-surge">高潮</a>、<a href="{{P}}layer/tsunami">津波</a>の地図タイルを、凡例の配色と結んでいます。</div></li>
+<li><span>国立国会図書館</span><div>件名標目の<a href="http://id.ndl.go.jp/auth/ndlsh/001348030">ハザードマップ</a>、<a href="http://id.ndl.go.jp/auth/ndlsh/00571545">水害</a>、<a href="http://id.ndl.go.jp/auth/ndlsh/00570954">色覚異常</a>、<a href="http://id.ndl.go.jp/auth/ndlsh/00562820">配色</a>を主題にしています。</div></li>
+<li><span>医学用語とWikidata</span><div>見え方の条件（<a href="{{P}}vision/protanopia">1型</a>、<a href="{{P}}vision/deuteranopia">2型</a>、<a href="{{P}}vision/tritanopia">3型</a>）から、HPO、MONDO、Disease Ontology、Wikidataの用語へたどれます。</div></li>
+</ul>
+
+<h2>SPARQLで調べる</h2>
+<p>データへの問い合わせを、このページの中で試せます。初回だけ約5MBを読み込みます。</p>
+<div class="qbar"><label for="sample">質問の例</label><select id="sample"></select></div>
+<textarea id="q" spellcheck="false" aria-label="SPARQLの問い合わせ文"></textarea>
+<div class="qbar"><button type="button" class="main" id="run">実行する</button><span id="state" role="status"></span></div>
+<div id="out"></div>
+
+<h2>ダウンロード</h2>
+<table class="dl"><thead><tr><th scope="col">内容</th><th scope="col" class="num">トリプル数</th><th scope="col" colspan="2">形式</th></tr></thead><tbody>{{DOWNLOADS}}</tbody></table>
+<p>全体の説明は<a href="{{P}}dataset/all">データセットのページ</a>、用語の定義は<a href="{{P}}ns">語彙のページ</a>にあります。どのURLも、末尾に <code>.ttl</code> か <code>.jsonld</code> を付けるとデータだけを取得できます。</p>
+
+<h2>更新のしかた</h2>
+<p>国の手引きや仕様書が改定されたら、元の数値を直して<a href="{{REPO}}">変換プログラム</a>を実行し、新しい版として公開します。計算結果のCSVと食い違うと、変換が止まります。</p>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<script id="data" type="application/json">{{DATA}}</script>
+<script src="{{P}}app.js"></script>
+<script type="module" src="{{P}}sparql.js"></script>

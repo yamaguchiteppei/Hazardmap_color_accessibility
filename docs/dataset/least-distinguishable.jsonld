@@ -1,0 +1,912 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.vienot1999.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "13.611"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "12.748"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "5.510"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "10.736"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.none.normal",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "7.979"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.vienot1999.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "5.387"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d1",
+"@type": "qb:ComponentSpecification",
+"qb:dimension": {
+"@id": "hz:palette"
+},
+"qb:order": 1
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.luminance.grayscale",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "7.338"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.none.normal",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "12.441"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "8.989"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.luminance.grayscale",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "6.268"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "6.629"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "8.251"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.tritanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "9.195"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.none.normal",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "12.536"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.vienot1999.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "5.604"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.machado2009.tritanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "3.425"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.vienot1999.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "1.935"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.vienot1999.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "11.156"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "7.342"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d3",
+"@type": "qb:ComponentSpecification",
+"qb:dimension": {
+"@id": "hz:simulationModel"
+},
+"qb:order": 3
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.tritanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "3.423"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m2",
+"@type": "qb:ComponentSpecification",
+"qb:measure": {
+"@id": "hz:leastDistinguishablePair"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.vienot1999.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "9.567"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.vienot1999.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "7.420"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "3.195"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.machado2009.tritanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "10.713"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable",
+"@type": "qb:DataSet",
+"dcterms:issued": {
+"@type": "xsd:date",
+"@value": "2026-12-28"
+},
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+},
+"dcterms:title": [
+{
+"@language": "en",
+"@value": "Least distinguishable pair of classes"
+},
+{
+"@language": "ja",
+"@value": "最も見分けにくい2区分"
+}
+],
+"qb:structure": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#structure"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d2",
+"@type": "qb:ComponentSpecification",
+"qb:dimension": {
+"@id": "hz:viewingCondition"
+},
+"qb:order": 2
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.luminance.grayscale",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "1.960"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.machado2009.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "5.332"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.vienot1999.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "1.999"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.machado2009.deuteranopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "3.096"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-a.luminance.grayscale",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "2.428"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-a"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.none.normal",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "9.893"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.luminance.grayscale",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "0.700"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail3-4"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/luminance"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/grayscale"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#structure",
+"@type": "qb:DataStructureDefinition",
+"qb:component": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m1"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d1"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#d3"
+}
+]
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#proposal-b.machado2009.tritanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "7.989"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank4-5"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/machado2009"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-standard6.vienot1999.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "6.985"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank5-6"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#ylorrd6.vienot1999.protanopia",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "8.300"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/rank2-3"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/vienot1999"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/protanopia"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#mlit-detailed8.none.normal",
+"@type": "qb:Observation",
+"hz:deltaE2000": {
+"@type": "xsd:decimal",
+"@value": "2.036"
+},
+"hz:leastDistinguishablePair": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail1-2"
+},
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-detailed8"
+},
+"hz:simulationModel": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none"
+},
+"hz:viewingCondition": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal"
+},
+"qb:dataSet": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable"
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/dataset/least-distinguishable#m1",
+"@type": "qb:ComponentSpecification",
+"qb:measure": {
+"@id": "hz:deltaE2000"
+}
+}
+]
+}

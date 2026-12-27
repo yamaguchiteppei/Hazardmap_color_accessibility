@@ -1,0 +1,9 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/normal> a skos:Concept,
+        hz:ViewingCondition ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Normal colour vision"@en,
+        "一般色覚"@ja .
+

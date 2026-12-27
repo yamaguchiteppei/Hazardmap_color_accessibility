@@ -1,0 +1,8 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/pair/detail3-6> a hz:ClassPair ;
+    rdfs:label "0.5〜1m と 5〜10m"@ja ;
+    hz:deeperClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail6> ;
+    hz:shallowerClass <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail3> .
+

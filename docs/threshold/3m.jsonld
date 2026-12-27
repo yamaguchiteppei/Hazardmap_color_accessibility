@@ -1,0 +1,70 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/threshold/3m",
+"@type": "hz:DepthThreshold",
+"dcterms:source": {
+"@id": "https://nlftp.mlit.go.jp/ksj/gml/datalist/A31_manual.pdf"
+},
+"hz:deeperClass": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail5"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3"
+}
+],
+"hz:depth": {
+"@type": "xsd:decimal",
+"@value": "3.0"
+},
+"hz:shallowerClass": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/detail4"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2"
+}
+],
+"qudt:hasUnit": {
+"@id": "unit:M"
+},
+"rdfs:comment": [
+{
+"@language": "en",
+"@value": "About the underside of the second floor"
+},
+{
+"@language": "ja",
+"@value": "2階の床下に相当"
+}
+],
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "3 m depth threshold"
+},
+{
+"@language": "ja",
+"@value": "浸水深 3m の境目"
+}
+]
+}

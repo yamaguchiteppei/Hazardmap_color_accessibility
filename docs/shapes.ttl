@@ -1,0 +1,24 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <https://schema.org/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+
+[] a sh:NodeShape ; sh:targetClass hz:DepthClass ;
+  sh:property [ sh:path hz:minDepthInclusive ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:lessThan hz:maxDepthExclusive ] ;
+  sh:property [ sh:path hz:maxDepthExclusive ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path skos:prefLabel ; sh:minCount 2 ; sh:uniqueLang true ] ;
+  sh:property [ sh:path skos:inScheme ; sh:minCount 1 ; sh:maxCount 1 ; sh:class skos:ConceptScheme ] .
+[] a sh:NodeShape ; sh:targetClass hz:LegendColor ;
+  sh:property [ sh:path hz:depthClass ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hz:DepthClass ] ;
+  sh:property [ sh:path hz:palette ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hz:Palette ] ;
+  sh:property [ sh:path schema:color ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^#[0-9a-f]{6}$" ] ;
+  sh:property [ sh:path hz:red ; sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 255 ] ;
+  sh:property [ sh:path hz:green ; sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 255 ] ;
+  sh:property [ sh:path hz:blue ; sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 255 ] .
+[] a sh:NodeShape ; sh:targetClass hz:ClassPair ;
+  sh:property [ sh:path hz:shallowerClass ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hz:DepthClass ] ;
+  sh:property [ sh:path hz:deeperClass ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hz:DepthClass ] .
+[] a sh:NodeShape ; sh:targetClass hz:TileLayer ;
+  sh:property [ sh:path hz:tileUrlTemplate ; sh:minCount 1 ; sh:pattern "\\{z\\}/\\{x\\}/\\{y\\}" ] ;
+  sh:property [ sh:path hz:legendPalette ; sh:minCount 1 ; sh:class hz:Palette ] .

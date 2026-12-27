@@ -1,0 +1,17 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/deuteranopia> a skos:Concept,
+        hz:ViewingCondition ;
+    dcterms:subject ndlsh:00570954 ;
+    skos:inScheme <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme> ;
+    skos:prefLabel "Deuteranopia"@en,
+        "2型色覚（2色覚）"@ja ;
+    skos:relatedMatch obo:HP_0011520,
+        wd:Q1201709 ;
+    hz:linearRgbMatrix "0.367322 0.860646 -0.227968 0.280085 0.672501 0.047413 -0.01182 0.04294 0.968881" .
+

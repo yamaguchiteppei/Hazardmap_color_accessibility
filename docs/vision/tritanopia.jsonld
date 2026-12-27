@@ -1,0 +1,55 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/tritanopia",
+"@type": [
+"hz:ViewingCondition",
+"skos:Concept"
+],
+"dcterms:subject": {
+"@id": "ndlsh:00570954"
+},
+"hz:linearRgbMatrix": "1.255528 -0.076749 -0.178779 -0.078411 0.930809 0.147602 0.004733 0.691367 0.3039",
+"skos:inScheme": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/vision/scheme"
+},
+"skos:prefLabel": [
+{
+"@language": "en",
+"@value": "Tritanopia"
+},
+{
+"@language": "ja",
+"@value": "3型色覚（2色覚）"
+}
+],
+"skos:relatedMatch": [
+{
+"@id": "obo:MONDO_0008610"
+},
+{
+"@id": "obo:HP_0000552"
+},
+{
+"@id": "obo:DOID_11661"
+}
+]
+}

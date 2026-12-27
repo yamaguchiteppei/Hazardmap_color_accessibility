@@ -1,0 +1,47 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6/1",
+"@type": "hz:LegendColor",
+"hz:blue": 178,
+"hz:contrastWithBlack": {
+"@type": "xsd:decimal",
+"@value": "20.2"
+},
+"hz:depthClass": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1"
+},
+"hz:green": 255,
+"hz:lightness": {
+"@type": "xsd:decimal",
+"@value": "98.4"
+},
+"hz:order": 1,
+"hz:palette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/ylorrd6"
+},
+"hz:red": 255,
+"rdfs:label": {
+"@language": "ja",
+"@value": "ColorBrewer YlOrRd（比較用） 0.5m未満"
+},
+"schema:color": "#ffffb2"
+}

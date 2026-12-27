@@ -1,0 +1,7 @@
+@prefix hz: <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/model/none> a hz:SimulationModel ;
+    rdfs:label "No simulation"@en,
+        "変換なし"@ja .
+

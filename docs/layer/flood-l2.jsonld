@@ -1,0 +1,60 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/layer/flood-l2",
+"@type": [
+"hz:TileLayer",
+"dcat:Dataset"
+],
+"dcat:landingPage": {
+"@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+},
+"dcterms:publisher": {
+"@language": "ja",
+"@value": "国土交通省・国土地理院 ハザードマップポータルサイト"
+},
+"dcterms:source": {
+"@id": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/opendata.html"
+},
+"dcterms:subject": {
+"@id": "ndlsh:001348030"
+},
+"dcterms:title": [
+{
+"@language": "en",
+"@value": "Flood inundation (maximum assumed scale), Kasaneru Hazard Map tiles"
+},
+{
+"@language": "ja",
+"@value": "洪水浸水想定区域（想定最大規模） 重ねるハザードマップ"
+}
+],
+"hz:legendPalette": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"hz:maxZoom": 17,
+"hz:minZoom": 2,
+"hz:tileUrlTemplate": "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png",
+"rdfs:comment": {
+"@language": "ja",
+"@value": "2026-12-28に東京都江東区付近と愛媛県大洲市付近の2枚のタイルで、3〜5mと10〜20mの色が標準配色と一致することを確認。"
+}
+}

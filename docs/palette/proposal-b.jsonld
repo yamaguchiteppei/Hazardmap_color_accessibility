@@ -1,0 +1,86 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors",
+"rdf:first": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/1"
+},
+"rdf:rest": {
+"@list": [
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/2"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/3"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/4"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/5"
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b/6"
+}
+]
+}
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b",
+"@type": "hz:Palette",
+"hz:classScheme": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6"
+},
+"hz:colors": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/proposal-b#colors"
+},
+"hz:meanShiftFromStandard": {
+"@type": "xsd:decimal",
+"@value": "6.0"
+},
+"hz:status": {
+"@id": "hz:ResearchProposal"
+},
+"prov:wasDerivedFrom": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/palette/mlit-standard6"
+},
+"prov:wasGeneratedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/activity/optimisation"
+},
+"rdfs:comment": {
+"@language": "ja",
+"@value": "計算による検討用の候補で、公的な基準ではありません。当事者による評価は行っていません。"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "提案配色B（白黒コピーも考慮）"
+},
+{
+"@language": "en",
+"@value": "Proposed palette B (also considers grayscale)"
+}
+]
+}
+]
+}

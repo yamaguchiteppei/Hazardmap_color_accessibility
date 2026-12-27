@@ -1,0 +1,1146 @@
+{
+"@context": {
+"dcat": "http://www.w3.org/ns/dcat#",
+"dcterms": "http://purl.org/dc/terms/",
+"foaf": "http://xmlns.com/foaf/0.1/",
+"hz": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns#",
+"ndlsh": "http://id.ndl.go.jp/auth/ndlsh/",
+"obo": "http://purl.obolibrary.org/obo/",
+"owl": "http://www.w3.org/2002/07/owl#",
+"prov": "http://www.w3.org/ns/prov#",
+"qb": "http://purl.org/linked-data/cube#",
+"qudt": "http://qudt.org/schema/qudt/",
+"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+"schema": "https://schema.org/",
+"skos": "http://www.w3.org/2004/02/skos/core#",
+"unit": "http://qudt.org/vocab/unit/",
+"void": "http://rdfs.org/ns/void#",
+"wd": "http://www.wikidata.org/entity/",
+"xsd": "http://www.w3.org/2001/XMLSchema#"
+},
+"@graph": [
+{
+"@id": "hz:classPair",
+"@type": [
+"qb:DimensionProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "比べた2区分"
+},
+{
+"@language": "en",
+"@value": "Pair of classes compared"
+}
+],
+"rdfs:range": {
+"@id": "hz:ClassPair"
+}
+},
+{
+"@id": "hz:errorRate",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "別の区分に読む確率（仮定下）"
+},
+{
+"@language": "en",
+"@value": "Misreading rate under the assumed noise"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:maxZoom",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:TileLayer"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Maximum zoom"
+},
+{
+"@language": "ja",
+"@value": "最大ズーム"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:simulationModel",
+"@type": [
+"rdf:Property",
+"qb:DimensionProperty"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Simulation model"
+},
+{
+"@language": "ja",
+"@value": "計算モデル"
+}
+],
+"rdfs:range": {
+"@id": "hz:SimulationModel"
+}
+},
+{
+"@id": "hz:meanShiftFromStandard",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:Palette"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "標準配色からの平均変更量（CIEDE2000）"
+},
+{
+"@language": "en",
+"@value": "Mean change from the standard (CIEDE2000)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:minZoom",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:TileLayer"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Minimum zoom"
+},
+{
+"@language": "ja",
+"@value": "最小ズーム"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:ComparisonOnly",
+"@type": "hz:PaletteStatus",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "比較用"
+},
+{
+"@language": "en",
+"@value": "For comparison only"
+}
+]
+},
+{
+"@id": "hz:nextDeeper",
+"@type": "owl:ObjectProperty",
+"rdfs:domain": {
+"@id": "hz:DepthClass"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "次に深い区分"
+},
+{
+"@language": "en",
+"@value": "Next deeper class"
+}
+],
+"rdfs:range": {
+"@id": "hz:DepthClass"
+}
+},
+{
+"@id": "hz:order",
+"@type": "owl:DatatypeProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "浅い順の番号"
+},
+{
+"@language": "en",
+"@value": "Order from shallowest"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:underestimateRate",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "浅い区分に読む確率（仮定下）"
+},
+{
+"@language": "en",
+"@value": "Underestimate rate under the assumed noise"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:OfficialGuideline",
+"@type": "hz:PaletteStatus",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "公的な手引きの配色"
+},
+{
+"@language": "en",
+"@value": "Published in an official guideline"
+}
+]
+},
+{
+"@id": "hz:missed3mRate",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Rate of reading 3 m or more as under 3 m"
+},
+{
+"@language": "ja",
+"@value": "3m以上を3m未満と読む確率（仮定下）"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:assumedNoise",
+"@type": [
+"rdf:Property",
+"qb:DimensionProperty"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "仮定した知覚ノイズ（OKLab×100）"
+},
+{
+"@language": "en",
+"@value": "Assumed perceptual noise (OKLab x100)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:ClassPair",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Pair of depth classes"
+},
+{
+"@language": "ja",
+"@value": "浸水深区分の組"
+}
+]
+},
+{
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns",
+"@type": "owl:Ontology",
+"dcterms:license": {
+"@id": "https://creativecommons.org/licenses/by/4.0/"
+},
+"dcterms:title": [
+{
+"@language": "ja",
+"@value": "浸水深凡例の語彙"
+},
+{
+"@language": "en",
+"@value": "Flood depth legend vocabulary"
+}
+],
+"owl:versionInfo": "1.0.0"
+},
+{
+"@id": "hz:legendPalette",
+"@type": "owl:ObjectProperty",
+"rdfs:domain": {
+"@id": "hz:TileLayer"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Palette used by the layer"
+},
+{
+"@language": "ja",
+"@value": "凡例に使われている配色"
+}
+],
+"rdfs:range": {
+"@id": "hz:Palette"
+}
+},
+{
+"@id": "hz:deltaE2000",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "色差 CIEDE2000"
+},
+{
+"@language": "en",
+"@value": "Colour difference CIEDE2000"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:contrastWithBlack",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:LegendColor"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "黒文字とのコントラスト比"
+},
+{
+"@language": "en",
+"@value": "Contrast ratio with black text"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:KsjDepthRankCode",
+"@type": "rdfs:Datatype",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "国土数値情報の浸水ランクコード"
+},
+{
+"@language": "en",
+"@value": "Depth rank code of National Land Numerical Information"
+}
+]
+},
+{
+"@id": "hz:TileLayer",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "地図タイル"
+},
+{
+"@language": "en",
+"@value": "Map tile layer"
+}
+],
+"rdfs:subClassOf": {
+"@id": "dcat:Dataset"
+}
+},
+{
+"@id": "hz:shallowerClass",
+"@type": "owl:ObjectProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "浅い側の区分"
+},
+{
+"@language": "en",
+"@value": "Shallower class"
+}
+],
+"rdfs:range": {
+"@id": "hz:DepthClass"
+}
+},
+{
+"@id": "hz:minDepthInclusive",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:DepthClass"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Lower bound, inclusive (m)"
+},
+{
+"@language": "ja",
+"@value": "下限（以上、m）"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:blue",
+"@type": "owl:DatatypeProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "B (0-255)"
+},
+{
+"@language": "en",
+"@value": "Blue (0-255)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:colors",
+"@type": "owl:ObjectProperty",
+"rdfs:domain": {
+"@id": "hz:Palette"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "色のリスト（浅い順）"
+},
+{
+"@language": "en",
+"@value": "Colours, shallowest first"
+}
+],
+"rdfs:range": {
+"@id": "rdf:List"
+}
+},
+{
+"@id": "hz:deeperClass",
+"@type": "owl:ObjectProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "深い側の区分"
+},
+{
+"@language": "en",
+"@value": "Deeper class"
+}
+],
+"rdfs:range": {
+"@id": "hz:DepthClass"
+}
+},
+{
+"@id": "hz:maxDepthExclusive",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:DepthClass"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "上限（未満、m）"
+},
+{
+"@language": "en",
+"@value": "Upper bound, exclusive (m)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:ksjDepthRankCode",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:DepthClass"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "国土数値情報の浸水ランクコード"
+},
+{
+"@language": "en",
+"@value": "Depth rank code in National Land Numerical Information"
+}
+],
+"rdfs:range": {
+"@id": "xsd:string"
+}
+},
+{
+"@id": "hz:SimulationModel",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "見え方を計算するモデル"
+},
+{
+"@language": "en",
+"@value": "Simulation model"
+}
+]
+},
+{
+"@id": "hz:depthClass",
+"@type": [
+"qb:DimensionProperty",
+"owl:ObjectProperty"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "浸水深の区分"
+},
+{
+"@language": "en",
+"@value": "Depth class"
+}
+],
+"rdfs:range": {
+"@id": "hz:DepthClass"
+}
+},
+{
+"@id": "hz:nearestLegendClass",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "最も近い色の凡例区分"
+},
+{
+"@language": "en",
+"@value": "Class with the nearest legend colour"
+}
+],
+"rdfs:range": {
+"@id": "hz:DepthClass"
+}
+},
+{
+"@id": "hz:ResearchProposal",
+"@type": "hz:PaletteStatus",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Research proposal"
+},
+{
+"@language": "ja",
+"@value": "研究による提案"
+}
+]
+},
+{
+"@id": "hz:green",
+"@type": "owl:DatatypeProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Green (0-255)"
+},
+{
+"@language": "ja",
+"@value": "G (0-255)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:classShift",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Shift in classes (positive is deeper)"
+},
+{
+"@language": "ja",
+"@value": "区分のずれ（正は深い側）"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:depth",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:DepthThreshold"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "深さ（m）"
+},
+{
+"@language": "en",
+"@value": "Depth (m)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:DepthThreshold",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Depth threshold"
+},
+{
+"@language": "ja",
+"@value": "浸水深の境目"
+}
+]
+},
+{
+"@id": "hz:palette",
+"@type": [
+"qb:DimensionProperty",
+"owl:ObjectProperty"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Palette"
+},
+{
+"@language": "ja",
+"@value": "配色"
+}
+],
+"rdfs:range": {
+"@id": "hz:Palette"
+}
+},
+{
+"@id": "hz:overlay",
+"@type": "owl:ObjectProperty",
+"rdfs:domain": {
+"@id": "hz:LegendColor"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Overlay colour"
+},
+{
+"@language": "ja",
+"@value": "地図に重ねるときの半透明色"
+}
+],
+"rdfs:range": {
+"@id": "hz:OverlayColor"
+}
+},
+{
+"@id": "hz:LegendColor",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Legend colour"
+},
+{
+"@language": "ja",
+"@value": "凡例の1色"
+}
+]
+},
+{
+"@id": "hz:status",
+"@type": "owl:ObjectProperty",
+"rdfs:domain": {
+"@id": "hz:Palette"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "配色の位置づけ"
+},
+{
+"@language": "en",
+"@value": "Status"
+}
+],
+"rdfs:range": {
+"@id": "hz:PaletteStatus"
+}
+},
+{
+"@id": "hz:DepthClass",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Flood depth class"
+},
+{
+"@language": "ja",
+"@value": "浸水深の区分"
+}
+],
+"rdfs:subClassOf": {
+"@id": "skos:Concept"
+}
+},
+{
+"@id": "hz:red",
+"@type": "owl:DatatypeProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Red (0-255)"
+},
+{
+"@language": "ja",
+"@value": "R (0-255)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:linearRgbMatrix",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:ViewingCondition"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "3x3 matrix applied to linear RGB, row-major"
+},
+{
+"@language": "ja",
+"@value": "線形RGBに掛ける3×3行列（行優先）"
+}
+],
+"rdfs:range": {
+"@id": "xsd:string"
+}
+},
+{
+"@id": "hz:Palette",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Legend palette"
+},
+{
+"@language": "ja",
+"@value": "凡例の配色"
+}
+]
+},
+{
+"@id": "hz:PaletteStatus",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Palette status"
+},
+{
+"@language": "ja",
+"@value": "配色の位置づけ"
+}
+]
+},
+{
+"@id": "hz:OverlayColor",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "地図に重ねる半透明色"
+},
+{
+"@language": "en",
+"@value": "Semi-transparent overlay colour"
+}
+]
+},
+{
+"@id": "hz:classScheme",
+"@type": "owl:ObjectProperty",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "使っている区分"
+},
+{
+"@language": "en",
+"@value": "Class scheme used"
+}
+],
+"rdfs:range": {
+"@id": "skos:ConceptScheme"
+}
+},
+{
+"@id": "hz:basemapGray",
+"@type": [
+"qb:DimensionProperty",
+"rdf:Property"
+],
+"rdfs:comment": {
+"@language": "ja",
+"@value": "RGBが等しい灰色の値。"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Basemap gray level (255 is white)"
+},
+{
+"@language": "ja",
+"@value": "下地の明るさ（255が白）"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:transparency",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:OverlayColor"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "透過率 (0-255、大きいほど透ける)"
+},
+{
+"@language": "en",
+"@value": "Transparency (0-255, larger is clearer)"
+}
+],
+"rdfs:range": {
+"@id": "xsd:integer"
+}
+},
+{
+"@id": "hz:lightness",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:LegendColor"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "ja",
+"@value": "明度 L*"
+},
+{
+"@language": "en",
+"@value": "Lightness L*"
+}
+],
+"rdfs:range": {
+"@id": "xsd:decimal"
+}
+},
+{
+"@id": "hz:leastDistinguishablePair",
+"@type": [
+"qb:MeasureProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Least distinguishable pair"
+},
+{
+"@language": "ja",
+"@value": "最も見分けにくい2区分"
+}
+],
+"rdfs:range": {
+"@id": "hz:ClassPair"
+}
+},
+{
+"@id": "hz:viewingCondition",
+"@type": [
+"qb:DimensionProperty",
+"rdf:Property"
+],
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Viewing condition"
+},
+{
+"@language": "ja",
+"@value": "見え方"
+}
+],
+"rdfs:range": {
+"@id": "hz:ViewingCondition"
+}
+},
+{
+"@id": "hz:ViewingCondition",
+"@type": "owl:Class",
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Viewing condition"
+},
+{
+"@language": "ja",
+"@value": "見え方の条件"
+}
+],
+"rdfs:subClassOf": {
+"@id": "skos:Concept"
+}
+},
+{
+"@id": "hz:tileUrlTemplate",
+"@type": "owl:DatatypeProperty",
+"rdfs:domain": {
+"@id": "hz:TileLayer"
+},
+"rdfs:isDefinedBy": {
+"@id": "https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/ns"
+},
+"rdfs:label": [
+{
+"@language": "en",
+"@value": "Tile URL template"
+},
+{
+"@language": "ja",
+"@value": "タイルのURL"
+}
+],
+"rdfs:range": {
+"@id": "xsd:string"
+}
+}
+]
+}

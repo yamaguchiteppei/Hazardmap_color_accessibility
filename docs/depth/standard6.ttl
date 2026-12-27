@@ -1,0 +1,18 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ndlsh: <http://id.ndl.go.jp/auth/ndlsh/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/standard6> a skos:ConceptScheme ;
+    dcterms:source <https://nlftp.mlit.go.jp/ksj/gml/product_spec/KS-PS-A31a-v4_2.pdf>,
+        <https://www.mlit.go.jp/river/basic_info/jigyo_keikaku/saigai/tisiki/hazardmap/pdf/suigai_hazardmap_tebiki.pdf> ;
+    dcterms:subject ndlsh:001348030,
+        ndlsh:00571545 ;
+    skos:hasTopConcept <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank1>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank2>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank3>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank4>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank5>,
+        <https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/depth/rank6> ;
+    skos:prefLabel "Flood depth classes (standard, 6 levels)"@en,
+        "浸水深の区分（標準6段階）"@ja .
+

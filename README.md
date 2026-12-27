@@ -100,6 +100,41 @@ A案は「4種類の色覚で色差10以上」、B案は「白黒を含めて理
 
 最初の2つは実験3、3つ目は白黒の上限値、4つ目は実験1の結果に基づく提案です。模様や線の効果そのものは、この研究では測っていません。
 
+## Linked Open Data
+
+凡例（浸水深の区分と色）と、このページの全計算結果を、Linked Open Dataとしても公開しています。
+
+**[浸水深凡例LOD を開く](https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/)**：配色の比較、SPARQLの検索、ダウンロード
+
+ハザードマップの凡例は、これまで主にPDFの表や画像で示されてきました。色と深さの対応に固有のURLを付け、次のデータと結んでいます。
+
+| つなぎ先 | 使いみち |
+|---|---|
+| 国土数値情報の浸水ランクコード (1〜6) | コードから、深さの範囲と色を引く |
+| 重ねるハザードマップの地図タイル | タイルの色が表す深さを知る、別の配色に塗り替える |
+| 国立国会図書館件名標目 (NDLSH) | ハザードマップ、水害、色覚異常、配色の資料へたどる |
+| HPO、MONDO、Disease Ontology、Wikidata | 色覚特性の用語へたどる |
+
+| URIの形 | 例 |
+|---|---|
+| 浸水深の区分 | `depth/rank3`（3〜5m）、`depth/detail4`（詳細8段階の1〜3m） |
+| 深さの境目 | `threshold/3m` |
+| 配色と色 | `palette/mlit-standard6`、`palette/mlit-standard6/3` |
+| 見え方 | `vision/deuteranopia` |
+| 計算結果 | `dataset/color-difference#...`（RDF Data Cube） |
+
+先頭に `https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/` を付けると開けます。末尾に `.ttl` か `.jsonld` を付けると、データだけを取得できます。GitHub Pagesでは1つのURLで形式を切り替えられないため、この方法にしています。
+
+```bash
+pip install -e ".[lod,test]"
+python scripts/build_lod.py   # docs/ を作り直す
+pytest                        # 元のCSVとの全件一致、SHACL、リンク切れを確認
+```
+
+公開するときは、Settings → Pages で Branch を `main`、フォルダーを `/docs` にします。
+
+国の手引きや仕様書が改定されたときは、`src/hazardcolor/palettes.py` の値を直して実験と変換をやり直し、版番号を上げて公開します。
+
 ## 限界
 
 - 当事者を含む人での評価を行っていません。次の段階として最も重要です。
@@ -126,7 +161,8 @@ python scripts/make_figures.py      # figures/ を作り直す (日本語フォ�
 | `src/hazardcolor/` | 色変換、評価指標、配色探索 |
 | `scripts/` | 実験と作図 |
 | `results/` | 全結果のCSV |
-| `tests/` | CIEDE2000の公表検証値との照合など |
+| `tests/` | CIEDE2000の公表検証値との照合、LODの検証 |
+| `docs/` | 公開ページとLinked Open Data |
 
 ## 出典
 
@@ -143,6 +179,8 @@ python scripts/make_figures.py      # figures/ を作り直す (日本語フォ�
 
 We evaluated Japan's national colour standard for flood-depth maps under simulated colour vision deficiency, grayscale printing and darker basemaps. Under simulated deuteranopia the least distinguishable pair is the one that straddles the 3 m threshold (ΔE00 5.5, against 14.5 for normal vision). In grayscale, the 5–10 m and 10–20 m classes nearly merge (2.0). Palette A changes the standard by a mean ΔE00 of 4.0 and keeps every pair above 10 for all four simulated vision types. Palette B is a compromise that also covers grayscale. Colour alone cannot fix everything: with legible black labels, six grayscale classes cannot exceed ΔE00 7.7, and neither palette removes the class shifts caused by darker basemaps. This is a simulation study, and no human evaluation has been done yet.
 
+The legend and all results are also published as [Linked Open Data](https://yamaguchiteppei.github.io/Hazardmap_color_accessibility/) (Turtle and JSON-LD, CC BY 4.0), linked to the depth rank codes of National Land Numerical Information, official hazard map tiles, NDL Subject Headings, HPO, MONDO, Disease Ontology and Wikidata.
+
 ## ライセンス
 
-コードと配色案は [MIT License](LICENSE) です。
+コードと配色案は [MIT License](LICENSE)、`docs/` のLinked Open Dataは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。`docs/vendor/` のOxigraphはMITまたはApache-2.0です。
