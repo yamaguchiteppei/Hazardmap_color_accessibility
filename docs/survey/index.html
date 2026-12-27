@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ハザードマップの色の読みやすさ調査</title><meta name="robots" content="noindex">
+<style>
+:root{--ink:#10243f;--soft:#4c5d74;--line:#c5cdd8;--link:#0b4fa0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.8 "BIZ UDPGothic","Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif}
+main{max-width:920px;margin:0 auto;padding:20px 20px 60px}
+h1{font-size:1.6rem;line-height:1.45;margin:.6rem 0 .8rem}
+h2{font-size:1.15rem;line-height:1.6;margin:1.8rem 0 .3rem}
+p{margin:.3rem 0 .9rem;max-width:42em}ul{margin:.2rem 0 1rem;padding-left:1.3em;max-width:42em}
+.soft{color:var(--soft);font-size:.9rem}
+button{font:inherit;color:inherit;background:#fff;border:1px solid var(--ink);padding:.6rem 1.2rem;cursor:pointer;line-height:1.5}
+button.main{background:var(--ink);color:#fff;font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.trial{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;align-items:start}
+canvas{display:block;width:100%;height:auto;border:1.5px solid var(--ink)}
+.key{display:flex;flex-direction:column;border:1.5px solid var(--ink)}
+.key button{border:0;border-top:1px solid var(--ink);display:flex;align-items:center;gap:.8rem;padding:0;text-align:left;min-height:52px}
+.key button:first-child{border-top:0}
+.key i{width:72px;align-self:stretch;border-right:1px solid var(--ink)}
+.bar{height:6px;background:#e3e8ee;margin:.2rem 0 1rem}.bar i{display:block;height:100%;background:var(--ink)}
+.ask{margin:0 0 .6rem;font-weight:700}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
+.pair p{margin:.2rem 0 0;text-align:center}
+fieldset{border:0;padding:0;margin:1.6rem 0 0}legend{font-weight:700;padding:0;margin-bottom:.4rem}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}
+.opts label{position:relative}.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:block;border:1px solid var(--ink);padding:.45rem .9rem;line-height:1.5}
+.opts input:checked+span{background:var(--ink);color:#fff}.opts input:focus-visible+span{outline:3px solid var(--link);outline-offset:2px}
+textarea{width:100%;height:7.5rem;font:.85rem/1.6 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--ink);padding:.7rem;color:inherit;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
+@media(max-width:700px){main{padding:12px 16px 40px}.trial{grid-template-columns:1fr;gap:10px}.key button{min-height:45px}h1{font-size:1.35rem}.pair{gap:8px}}
+</style></head><body><main id="app"></main>
+<script>
+// 配色は ../palette/mlit-standard6 と ../palette/proposal-a と同じ (tests/test_survey.py で確認)
+const PAL = { S: ['#f7f5a9', '#ffd8c0', '#ffb7b7', '#ff9191', '#f285c9', '#dc7adc'], A: ['#fbf8a4', '#ffdbc5', '#f2b1c0', '#ff8d8d', '#c497c4', '#d06bdb'] };
+const LEVEL = ['0.5m未満', '0.5〜3m', '3〜5m', '5〜10m', '10〜20m', '20m以上'];
+const app = document.getElementById('app'), W = 320, H = 240, REPS = 2;
+const rnd = (() => { const a = new Uint32Array(1); return () => (crypto.getRandomValues(a), a[0] / 2 ** 32); })();
+const seeded = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 2 ** 32; };
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// 架空の地形。6区分がどれも十分な広さになるよう、深さの順位で区切る
+function terrain(seed) {
+  const r = seeded(seed), g = new Float32Array(W * H);
+  for (const [cell, amp] of [[90, 1], [45, .5], [22, .18]]) {
+    const nx = Math.ceil(W / cell) + 3, ny = Math.ceil(H / cell) + 3, n = [...Array(nx * ny)].map(r), ox = r() * cell, oy = r() * cell, s = t => t * t * (3 - 2 * t);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const u = (x + ox) / cell, v = (y + oy) / cell, i = u | 0, j = v | 0, a = s(u - i), b = s(v - j), k = j * nx + i;
+      g[y * W + x] += amp * ((n[k] * (1 - a) + n[k + 1] * a) * (1 - b) + (n[k + nx] * (1 - a) + n[k + nx + 1] * a) * b);
+    }
+  }
+  const o = Float32Array.from(g).sort(), cut = [.12, .26, .41, .56, .71, .86].map(q => o[Math.floor(q * o.length)]);
+  const c = new Int8Array(W * H); for (let i = 0; i < c.length; i++) { let k = -1; while (k < 5 && g[i] >= cut[k + 1]) k++; c[i] = k; }
+  const roads = [...Array(5)].map((_, i) => { const p = r() * (i % 2 ? W : H), a = 8 + r() * 14, f = .015 + r() * .02, h = r() * 6; return [i % 2, p, a, f, h]; });
+  return { c, roads };
+}
+function spot(t, k, r) { // 印の中がすべて同じ区分になる場所
+  const R = 9, ok = [];
+  for (let y = 16; y < H - 16; y += 3) for (let x = 16; x < W - 16; x += 3) {
+    let same = true;
+    for (let d = 0; d < 16 && same; d++) for (const q of [R, R / 2, 0]) if (t.c[Math.round(y + q * Math.sin(d * Math.PI / 8)) * W + Math.round(x + q * Math.cos(d * Math.PI / 8))] !== k) { same = false; break; }
+    if (same) ok.push([x, y]);
+  }
+  return ok.length ? ok[Math.floor(r() * ok.length)] : null;
+}
+function makeMap(k) { for (; ;) { const seed = Math.floor(rnd() * 2 ** 31), t = terrain(seed), p = spot(t, k, rnd); if (p) return { t, p }; } }
+function draw(cv, { t, p }, pal, flip) {
+  const S = 3; cv.width = W * S; cv.height = H * S; const x = cv.getContext('2d'), im = new ImageData(W, H), rgb = PAL[pal].map(h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)));
+  for (let i = 0; i < t.c.length; i++) { const q = t.c[i] < 0 ? [255, 255, 255] : rgb[t.c[i]]; im.data.set([...q, 255], i * 4); }
+  const b = document.createElement('canvas'); b.width = W; b.height = H; b.getContext('2d').putImageData(im, 0, 0);
+  x.save(); if (flip) { x.translate(W * S, 0); x.scale(-1, 1); } x.imageSmoothingEnabled = false; x.drawImage(b, 0, 0, W * S, H * S);
+  x.globalCompositeOperation = 'multiply'; x.strokeStyle = '#d2d2d2'; x.lineWidth = 5;
+  for (const [v, p0, a, f, h] of t.roads) { x.beginPath(); for (let s = 0; s <= (v ? H : W); s += 4) { const q = p0 + a * Math.sin(s * f + h); x.lineTo((v ? q : s) * S, (v ? s : q) * S); } x.stroke(); }
+  x.restore();
+  if (p) { const px = (flip ? W - p[0] : p[0]) * S, py = p[1] * S; for (const [c, w] of [['#fff', 9], ['#000', 4]]) { x.beginPath(); x.arc(px, py, 9 * S, 0, 7); x.strokeStyle = c; x.lineWidth = w; x.stroke(); } }
+}
+
+const st = { id: [...Array(6)].map(() => 'abcdefghjkmnpqrstuvwxyz23456789'[Math.floor(rnd() * 31)]).join(''), log: [] };
+function plan() { // 同じ地図を両方の配色で1回ずつ見せる。片方は左右を反転し、続けて出さない
+  const base = []; for (let k = 0; k < 6; k++) for (let r = 0; r < REPS; r++) { const m = makeMap(k), f = rnd() < .5; base.push({ m, k, pal: 'S', flip: f }, { m, k, pal: 'A', flip: !f }); }
+  let best = base, gap = -1;
+  for (let i = 0; i < 300 && gap < 4; i++) { const a = shuffle([...base]); let g = 99; a.forEach((t, x) => a.forEach((u, y) => { if (y > x && t.m === u.m) g = Math.min(g, y - x); })); if (g > gap) { gap = g; best = a; } }
+  return best;
+}
+const top0 = () => { scrollTo(0, 0); };
+
+function intro() {
+  app.innerHTML = `<h1>ハザードマップの色の読みやすさ調査</h1>
+  <p>洪水ハザードマップの色から、水の深さをどれだけ読み取れるかを調べています。地図の印の深さを選ぶ問題が24問と、質問が4つあります。かかる時間は約5分です。</p>
+  <h2>始める前に</h2><ul><li>画面を明るくし、色を変える機能（Night Shift、ブルーライトカットなど）を切ってください。</li><li>色のついた眼鏡やフィルターは、外せるなら外してください。</li><li>途中で画面を閉じると、最初からになります。</li></ul>
+  <h2>回答の扱い</h2><ul><li>名前や連絡先は聞きません。回答は自動では送信されず、最後に出る「結果コード」をご自身で送ってもらいます。</li><li>送った相手（調査を頼んだ人）には、誰の回答かがわかります。公開する結果に、名前や一人ひとりの回答は載せません。</li><li>コードには、各問の答えと時間、質問への回答、ランダムな番号が入ります。</li><li>集計した結果は、LODチャレンジへの応募作品やGitHubで公開することがあります。</li><li>色の見え方の質問は、答えなくてもかまいません。参加は自由で、いつでもやめられます。</li></ul>
+  <p class="soft">地図はすべて架空の場所です。目の検査ではなく、結果から色覚の診断はできません。<br>実施：山口 哲平（個人の活動です）</p>
+  <div class="row"><button class="main" id="go">内容に同意して、練習を始める</button></div>`;
+  document.getElementById('go').onclick = () => practice(0);
+}
+function trial(t, head, done) {
+  app.innerHTML = `${head}<p class="ask" id="ask">丸い印の中は、どの深さですか？</p><div class="trial"><canvas role="img" aria-label="架空の浸水想定図。丸い印が1つあります"></canvas><div class="key" role="group" aria-labelledby="ask">${[5, 4, 3, 2, 1, 0].map(k => `<button type="button" data-k="${k}"><i style="background:${PAL[t.pal][k]}"></i>${LEVEL[k]}</button>`).join('')}</div></div>`;
+  draw(app.querySelector('canvas'), t.m, t.pal, t.flip); top0();
+  let t0 = null; requestAnimationFrame(() => requestAnimationFrame(n => { t0 = n; }));
+  app.querySelector('.key').onclick = e => { const b = e.target.closest('button'); if (!b || t0 === null) return; const ms = performance.now() - t0; t0 = null; done(+b.dataset.k, ms); };
+}
+function practice(i) {
+  const k = [4, 1][i], t = { m: makeMap(k), k, pal: rnd() < .5 ? 'S' : 'A', flip: false };
+  trial(t, `<h1>練習 ${i + 1}／2</h1>`, a => {
+    app.innerHTML = `<h1>${a === k ? '正解です' : `正解は「${LEVEL[k]}」です`}</h1><p>${i ? '本番は24問です。正解は表示されません。迷ったら、いちばん近いと思うものを選んでください。急がなくて大丈夫ですが、時間も記録します。' : '地図の色と、横（スマホでは下）の色を見比べて選びます。白い部分は浸水しない場所です。配色は問題ごとに変わることがあります。'}</p><div class="row"><button class="main">${i ? '本番を始める' : '次の練習へ'}</button></div>`;
+    app.querySelector('button').onclick = () => { if (!i) return practice(1); const p = plan(); run(p, 0); }; top0();
+  });
+}
+function run(p, i) {
+  if (i === p.length) return ask();
+  trial(p[i], `<p class="soft" style="margin:0">${i + 1}／${p.length}問</p><div class="bar"><i style="width:${i / p.length * 100}%"></i></div>`, (a, ms) => {
+    st.log.push([p[i].pal, p[i].k, a, Math.min(9999, Math.round(ms / 100))]);
+    app.querySelector('.trial').style.visibility = 'hidden'; setTimeout(() => run(p, i + 1), 250);
+  });
+}
+function ask() {
+  const L = rnd() < .5 ? ['S', 'A'] : ['A', 'S'], m = { t: makeMap(5).t }, q = (n, t, o) => `<fieldset><legend>${t}</legend><div class="opts">${o.map(([v, s]) => `<label><input type="radio" name="${n}" value="${v}"><span>${s}</span></label>`).join('')}</div></fieldset>`;
+  const lr = [[L[0], '左'], [L[1], '右'], ['N', '同じくらい']];
+  app.innerHTML = `<h1>最後に4つ教えてください</h1><div class="pair"><div><canvas role="img" aria-label="左の地図"></canvas><p>左</p></div><div><canvas role="img" aria-label="右の地図"></canvas><p>右</p></div></div>
+  ${q('p', '深さの違いがわかりやすいのは、どちらですか？', lr)}${q('d', '水が深い場所が、より危険に見えるのはどちらですか？', lr)}
+  ${q('v', '色の見え方について、あてはまるものを選んでください（答えなくてもかまいません）', [['0', '特に指摘されたことはない'], ['1', '1型色覚'], ['2', '2型色覚'], ['3', '3型色覚'], ['9', '色覚特性があるが、型はわからない'], ['X', '答えない']])}
+  ${q('s', '使った画面はどれですか？', [['M', 'スマホ'], ['T', 'タブレット'], ['P', 'パソコン']])}
+  <div class="row"><button class="main" id="end">結果コードを作る</button></div><p id="msg" role="status"></p>`;
+  app.querySelectorAll('canvas').forEach((c, i) => draw(c, m, L[i], false)); top0();
+  document.getElementById('end').onclick = () => {
+    const g = n => app.querySelector(`[name=${n}]:checked`)?.value;
+    if (!g('p') || !g('d') || !g('s')) { document.getElementById('msg').textContent = '色の見え方以外の3つを選んでください。'; return; }
+    finish(g('p') + g('d') + (g('v') || 'X') + g('s'));
+  };
+}
+function checksum(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 46656; return h.toString(36).padStart(3, '0'); }
+function finish(a) {
+  const body = `HZ1-${st.id}-${a}-${st.log.map(([p, k, r, t]) => `${p}${k + 1}${r + 1}${t}`).join('.')}`, code = `${body}-${checksum(body)}`;
+  app.innerHTML = `<h1>ありがとうございました</h1><p><strong>まだ送信されていません。</strong>下の結果コードを、この調査を頼んだ人にLINEやメールで送ってください。</p><textarea readonly aria-label="結果コード">${code}</textarea>
+  <div class="row"><button class="main" id="share">結果コードを送る</button><button id="copy">コピーする</button></div><p id="msg" role="status"></p>
+  <p class="soft">あとで取り消したいときは、番号「${st.id}」を伝えてください。</p>`;
+  const say = t => { document.getElementById('msg').textContent = t; }, ta = app.querySelector('textarea');
+  const copy = async () => { try { await navigator.clipboard.writeText(code); say('コピーしました。LINEやメールに貼り付けて送ってください。'); } catch { ta.focus(); ta.select(); say('自動でコピーできません。選択された文字をコピーしてください。'); } };
+  document.getElementById('copy').onclick = copy;
+  if (navigator.share) document.getElementById('share').onclick = () => navigator.share({ text: code }).catch(e => { if (e.name !== 'AbortError') copy(); }); else document.getElementById('share').remove();
+  top0();
+}
+intro();
+</script></body></html>

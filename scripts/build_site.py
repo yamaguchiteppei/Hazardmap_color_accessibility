@@ -66,7 +66,7 @@ def page(title, body, head="", cls=""):
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><link rel="stylesheet" href="{P}style.css"><link rel="icon" href="{P}icon.svg">{head}</head>
 <body class="{cls}">{body}
-<footer><p>山口 哲平（愛媛大学）が個人で作成した研究データです。公的機関のデータではありません。避難の判断には、お住まいの自治体の公式ハザードマップを使ってください。</p>
+<footer><p>山口 哲平が個人で作成した研究データです。公的機関のデータではありません。避難の判断には、お住まいの自治体の公式ハザードマップを使ってください。</p>
 <p>ライセンスは<a href="{L.CCBY}">CC BY 4.0</a>です。<a href="{L.REPO}">ソースコード</a></p></footer></body></html>"""
 
 
